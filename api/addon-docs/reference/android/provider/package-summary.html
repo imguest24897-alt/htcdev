@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+  <meta name="description" content="Javadoc API documentation." />
+
+<link rel="shortcut icon" type="image/x-icon" href="../../favicon.ico" />
+<title>
+
+  android.provider - HTC SDK Addon APIs.
+
+
+</title>
+<link href="../../../assets/doclava-developer-docs.css" rel="stylesheet" type="text/css" />
+<link href="../../../assets/customizations.css" rel="stylesheet" type="text/css" />
+<script src="../../../assets/search_autocomplete.js" type="text/javascript"></script>
+<script src="../../../assets/jquery-resizable.min.js" type="text/javascript"></script>
+<script src="../../../assets/doclava-developer-docs.js" type="text/javascript"></script>
+<script src="../../../assets/prettify.js" type="text/javascript"></script>
+<script type="text/javascript">
+  setToRoot("../../", "../../../assets/");
+</script>
+<script src="../../../assets/doclava-developer-reference.js" type="text/javascript"></script>
+<script src="../../../assets/navtree_data.js" type="text/javascript"></script>
+<script src="../../../assets/customizations.js" type="text/javascript"></script>
+<noscript>
+  <style type="text/css">
+    html,body{overflow:auto;}
+    #body-content{position:relative; top:0;}
+    #doc-content{overflow:visible;border-left:3px solid #666;}
+    #side-nav{padding:0;}
+    #side-nav .toggle-list ul {display:block;}
+    #resize-packages-nav{border-bottom:3px solid #666;}
+  </style>
+</noscript>
+</head>
+
+<body class="4.20">
+
+<div id="header">
+    <div id="headerLeft">
+    
+    </div>
+    <div id="headerRight">
+      
+  <div id="search" >
+      <div id="searchForm">
+          <form accept-charset="utf-8" class="gsc-search-box" 
+                onsubmit="return submit_search()">
+            <table class="gsc-search-box" cellpadding="0" cellspacing="0"><tbody>
+                <tr>
+                  <td class="gsc-input">
+                    <input id="search_autocomplete" class="gsc-input" type="text" size="33" autocomplete="off"
+                      title="search developer docs" name="q"
+                      value="search developer docs"
+                      onFocus="search_focus_changed(this, true)"
+                      onBlur="search_focus_changed(this, false)"
+                      onkeydown="return search_changed(event, true, '../../')"
+                      onkeyup="return search_changed(event, false, '../../')" />
+                  <div id="search_filtered_div" class="no-display">
+                      <table id="search_filtered" cellspacing=0>
+                      </table>
+                  </div>
+                  </td>
+                  <td class="gsc-search-button">
+                    <input type="submit" value="Search" title="search" id="search-button" class="gsc-search-button" />
+                  </td>
+                  <td class="gsc-clear-button">
+                    <div title="clear results" class="gsc-clear-button">&nbsp;</div>
+                  </td>
+                </tr></tbody>
+              </table>
+          </form>
+      </div><!-- searchForm -->
+  </div><!-- search -->
+      
+        
+  <div id="api-level-toggle">
+    <input type="checkbox" id="apiLevelCheckbox" onclick="toggleApiLevelSelector(this)" />
+    <label for="apiLevelCheckbox" class="disabled">Filter by API Level: </label>
+    <select id="apiLevelSelector">
+      <!-- option elements added by buildApiLevelSelector() -->
+    </select>
+  </div>
+  <script>
+   var SINCE_DATA = [ '2.0', '2.1', '2.2', '4.0', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '4.10', '4.11', '4.12', '4.20', '4.21' ];
+    
+    var SINCE_LABELS = [ '2.0', '2.1', '2.2', '4.0', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '4.10', '4.11', '4.12', '4.20', '4.21' ];
+    buildApiLevelSelector();
+    addLoadEvent(changeApiLevel);
+  </script>
+
+
+      
+    </div>
+</div><!-- header -->
+
+
+  <div class="g-section g-tpl-240" id="body-content">
+    <div class="g-unit g-first side-nav-resizable" id="side-nav">
+      <div id="swapper">
+        <div id="nav-panels">
+          <div id="resize-packages-nav">
+            <div id="packages-nav">
+              <div id="index-links"><nobr>
+                <a href="../../packages.html"  >Package Index</a> | 
+                <a href="../../classes.html" >Class Index</a></nobr>
+              </div>
+              <ul>
+                
+    <li class="api apilevel-2.0">
+  <a href="../../android/package-summary.html">android</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/app/package-summary.html">android.app</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/database/sqlite/package-summary.html">android.database.sqlite</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/media/audiofx/package-summary.html">android.media.audiofx</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/net/package-summary.html">android.net</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/net/cw/package-summary.html">android.net.cw</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/os/package-summary.html">android.os</a></li>
+    <li class="selected api apilevel-4.20">
+  <a href="../../android/provider/package-summary.html">android.provider</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/server/data/package-summary.html">android.server.data</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/telephony/package-summary.html">android.telephony</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/text/method/package-summary.html">android.text.method</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/text/style/package-summary.html">android.text.style</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/view/package-summary.html">android.view</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/webkit/package-summary.html">android.webkit</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/widget/package-summary.html">android.widget</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/package-summary.html">com.android.internal.telephony</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/cat/package-summary.html">com.android.internal.telephony.cat</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/cdma/package-summary.html">com.android.internal.telephony.cdma</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/gsm/package-summary.html">com.android.internal.telephony.gsm</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/htcims/package-summary.html">com.android.internal.telephony.htcims</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/google/android/net/package-summary.html">com.google.android.net</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/app/package-summary.html">com.htc.app</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/app/admin/package-summary.html">com.htc.app.admin</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/consts/package-summary.html">com.htc.consts</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/content/package-summary.html">com.htc.content</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/customization/package-summary.html">com.htc.customization</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/dialog/package-summary.html">com.htc.dialog</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/dlnainterface/package-summary.html">com.htc.dlnainterface</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/encrypt/package-summary.html">com.htc.encrypt</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/encrypt/tool/package-summary.html">com.htc.encrypt.tool</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/extension/package-summary.html">com.htc.extension</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/fragment/app/package-summary.html">com.htc.fragment.app</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/fragment/content/package-summary.html">com.htc.fragment.content</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/fragment/widget/package-summary.html">com.htc.fragment.widget</a></li>
+    <li class="api apilevel-4.2">
+  <a href="../../com/htc/graphic/package-summary.html">com.htc.graphic</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/htcjavaflag/package-summary.html">com.htc.htcjavaflag</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/package-summary.html">com.htc.lockscreen</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/idlescreen/package-summary.html">com.htc.lockscreen.fusion.idlescreen</a></li>
+    <li class="api apilevel-">
+  <a href="../../com/htc/lockscreen/fusion/open/package-summary.html">com.htc.lockscreen.fusion.open</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/view/package-summary.html">com.htc.lockscreen.fusion.view</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/widget/package-summary.html">com.htc.lockscreen.fusion.widget</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/widget/ctrl/package-summary.html">com.htc.lockscreen.fusion.widget.ctrl</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/widget/sense35/package-summary.html">com.htc.lockscreen.fusion.widget.sense35</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/idlescreen/package-summary.html">com.htc.lockscreen.idlescreen</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/idlescreen/phonecall/package-summary.html">com.htc.lockscreen.idlescreen.phonecall</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/idlescreen/pub/package-summary.html">com.htc.lockscreen.idlescreen.pub</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/keyboard/package-summary.html">com.htc.lockscreen.keyboard</a></li>
+    <li class="api apilevel-4.5">
+  <a href="../../com/htc/lockscreen/music/package-summary.html">com.htc.lockscreen.music</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/ntf/package-summary.html">com.htc.lockscreen.ntf</a></li>
+    <li class="api apilevel-">
+  <a href="../../com/htc/lockscreen/open/phone/package-summary.html">com.htc.lockscreen.open.phone</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/pub/package-summary.html">com.htc.lockscreen.pub</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/reminder/package-summary.html">com.htc.lockscreen.reminder</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/telephony/package-summary.html">com.htc.lockscreen.telephony</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/view/package-summary.html">com.htc.lockscreen.view</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/widget/package-summary.html">com.htc.lockscreen.widget</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/net/package-summary.html">com.htc.net</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/net/FourG/package-summary.html">com.htc.net.FourG</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/net/wimax/package-summary.html">com.htc.net.wimax</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/notification/package-summary.html">com.htc.notification</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/engine/package-summary.html">com.htc.painting.engine</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/engine/render/package-summary.html">com.htc.painting.engine.render</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/engine/stroke/package-summary.html">com.htc.painting.engine.stroke</a></li>
+    <li class="api apilevel-4.2">
+  <a href="../../com/htc/painting/pal/package-summary.html">com.htc.painting.pal</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu/package-summary.html">com.htc.painting.penmenu</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu/highlight/package-summary.html">com.htc.painting.penmenu.highlight</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu15/package-summary.html">com.htc.painting.penmenu15</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu15/view/package-summary.html">com.htc.painting.penmenu15.view</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/tool/pen/package-summary.html">com.htc.painting.tool.pen</a></li>
+    <li class="api apilevel-4.1">
+  <a href="../../com/htc/pen/package-summary.html">com.htc.pen</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/profileflag/package-summary.html">com.htc.profileflag</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/provider/package-summary.html">com.htc.provider</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/quickselection/package-summary.html">com.htc.quickselection</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/res/package-summary.html">com.htc.res</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/service/package-summary.html">com.htc.service</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/textselection/package-summary.html">com.htc.textselection</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/tracker/package-summary.html">com.htc.tracker</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/urlshorten/package-summary.html">com.htc.urlshorten</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/util/package-summary.html">com.htc.util</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/backup/package-summary.html">com.htc.util.backup</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/htcresutil/package-summary.html">com.htc.util.htcresutil</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/res/package-summary.html">com.htc.util.res</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/skin/package-summary.html">com.htc.util.skin</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/utils/perf/package-summary.html">com.htc.utils.perf</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/version/package-summary.html">com.htc.version</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/package-summary.html">com.htc.view</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/animation/package-summary.html">com.htc.view.animation</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/table/package-summary.html">com.htc.view.table</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/util/package-summary.html">com.htc.view.util</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/widget/package-summary.html">com.htc.widget</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/widget/internal/package-summary.html">com.htc.widget.internal</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/kddi/android/internal/telephony/cdma/package-summary.html">com.kddi.android.internal.telephony.cdma</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/kddi/android/internal/telephony/cdma/sms/package-summary.html">com.kddi.android.internal.telephony.cdma.sms</a></li>
+              </ul><br/>
+            </div> <!-- end packages -->
+          </div> <!-- end resize-packages -->
+          <div id="classes-nav">
+            <ul>
+              
+    <li><h2>Interfaces</h2>
+      <ul>
+        <li class="api apilevel-4.20"><a href="../../android/provider/Checkin.Crashes.html">Checkin.Crashes</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/Checkin.Events.html">Checkin.Events</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/Checkin.Properties.html">Checkin.Properties</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/Checkin.Stats.html">Checkin.Stats</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/Checkin.TriggerIntent.html">Checkin.TriggerIntent</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/htcCheckin.Crashes.html">htcCheckin.Crashes</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/htcCheckin.Events.html">htcCheckin.Events</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/htcCheckin.IntentAction.html">htcCheckin.IntentAction</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/htcCheckin.Message.html">htcCheckin.Message</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/htcCheckin.Properties.html">htcCheckin.Properties</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/htcCheckin.Stats.html">htcCheckin.Stats</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.DefaultAction.html">HtcContactsContract.DefaultAction</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcMessages.HtcPendingMsgColumns.html">HtcMessages.HtcPendingMsgColumns</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.SocialNetworkColumns.html">HtcUnionContact.SocialNetworkColumns</a></li>
+      </ul>
+    </li>
+              
+    <li><h2>Classes</h2>
+      <ul>
+        <li class="api apilevel-4.20"><a href="../../android/provider/Checkin.html">Checkin</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/htcCheckin.html">htcCheckin</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.html">HtcContactsContract</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.BALCKLIST.html">HtcContactsContract.BALCKLIST</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.BLACKLIST_PASSWORD.html">HtcContactsContract.BLACKLIST_PASSWORD</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.BLOCKED_NUMBER.html">HtcContactsContract.BLOCKED_NUMBER</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.BLOCKED_SIM.html">HtcContactsContract.BLOCKED_SIM</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.CallLogExt.html">HtcContactsContract.CallLogExt</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.CommonDataKinds.html">HtcContactsContract.CommonDataKinds</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.CommonDataKinds.Email.html">HtcContactsContract.CommonDataKinds.Email</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.CommonDataKinds.Phone.html">HtcContactsContract.CommonDataKinds.Phone</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.CommonDataKinds.StructuredName.html">HtcContactsContract.CommonDataKinds.StructuredName</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.Contacts.html">HtcContactsContract.Contacts</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.Diverted.html">HtcContactsContract.Diverted</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.EventInstance.html">HtcContactsContract.EventInstance</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.Frequency.html">HtcContactsContract.Frequency</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.Groups.html">HtcContactsContract.Groups</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.HtcEvent.html">HtcContactsContract.HtcEvent</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.HtcStructuredName.html">HtcContactsContract.HtcStructuredName</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.Intent.html">HtcContactsContract.Intent</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.Intent.UI.html">HtcContactsContract.Intent.UI</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.IpDial.html">HtcContactsContract.IpDial</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.Link.html">HtcContactsContract.Link</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.SIMContacts.html">HtcContactsContract.SIMContacts</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.SpeedDial.html">HtcContactsContract.SpeedDial</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.SuggestException.html">HtcContactsContract.SuggestException</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.Suggestion.html">HtcContactsContract.Suggestion</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.ThumbnailsSequence.html">HtcContactsContract.ThumbnailsSequence</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.UnknownContact.html">HtcContactsContract.UnknownContact</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.VIP.html">HtcContactsContract.VIP</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcContactsContract.VIP_SIM.html">HtcContactsContract.VIP_SIM</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcMessages.html">HtcMessages</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcMessages.HtcSms.html">HtcMessages.HtcSms</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcMessages.HtcSms.PendingMsg.html">HtcMessages.HtcSms.PendingMsg</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.html">HtcUnionContact</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.AllContacts.html">HtcUnionContact.AllContacts</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.Config.html">HtcUnionContact.Config</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.ContactMethodInfo.html">HtcUnionContact.ContactMethodInfo</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.ContactUtils.html">HtcUnionContact.ContactUtils</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.Group.html">HtcUnionContact.Group</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.HtcArrayAdapter.html">HtcUnionContact.HtcArrayAdapter</a>&lt;E&gt;</li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.Intents.html">HtcUnionContact.Intents</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.MyContactCard.html">HtcUnionContact.MyContactCard</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.PeopleInfo.html">HtcUnionContact.PeopleInfo</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.PhoneInfo.html">HtcUnionContact.PhoneInfo</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.SimContacts.html">HtcUnionContact.SimContacts</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.SimpleContactInfo.html">HtcUnionContact.SimpleContactInfo</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.SmartDialing.html">HtcUnionContact.SmartDialing</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.SpeedDial.html">HtcUnionContact.SpeedDial</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.Thumbnails.html">HtcUnionContact.Thumbnails</a></li>
+      </ul>
+    </li>
+              
+              
+    <li><h2>Enums</h2>
+      <ul>
+        <li class="api apilevel-4.20"><a href="../../android/provider/Checkin.Events.Tag.html">Checkin.Events.Tag</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/Checkin.Properties.Tag.html">Checkin.Properties.Tag</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/Checkin.Stats.Tag.html">Checkin.Stats.Tag</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/htcCheckin.Events.Tag.html">htcCheckin.Events.Tag</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/htcCheckin.Properties.Tag.html">htcCheckin.Properties.Tag</a></li>
+        <li class="api apilevel-4.20"><a href="../../android/provider/htcCheckin.Stats.Tag.html">htcCheckin.Stats.Tag</a></li>
+      </ul>
+    </li>
+              
+    <li><h2>Exceptions</h2>
+      <ul>
+        <li class="api apilevel-4.20"><a href="../../android/provider/HtcUnionContact.UnknowContactQueryURIException.html">HtcUnionContact.UnknowContactQueryURIException</a></li>
+      </ul>
+    </li>
+              
+            </ul><br/>
+          </div><!-- end classes -->
+        </div><!-- end nav-panels -->
+        <div id="nav-tree" style="display:none">
+          <div id="index-links"><nobr>
+            <a href="../../packages.html"  >Package Index</a> | 
+            <a href="../../classes.html" >Class Index</a></nobr>
+          </div>
+        </div><!-- end nav-tree -->
+      </div><!-- end swapper -->
+    </div> <!-- end side-nav -->
+    <script>
+      if (!isMobile) {
+        $("<a href='#' id='nav-swap' onclick='swapNav();return false;' style='font-size:10px;line-height:9px;margin-left:1em;text-decoration:none;'><span id='tree-link'>Use Tree Navigation</span><span id='panel-link' style='display:none'>Use Panel Navigation</span></a>").appendTo("#side-nav");
+        chooseDefaultNav();
+        if ($("#nav-tree").is(':visible')) {
+          init_default_navtree("../../");
+        } else {
+          addLoadEvent(function() {
+            scrollIntoView("packages-nav");
+            scrollIntoView("classes-nav");
+          });
+        }
+        $("#swapper").css({borderBottom:"2px solid #aaa"});
+      } else {
+        swapNav(); // tree view should be used on mobile
+      }
+    </script>
+
+
+
+<div class="g-unit" id="doc-content">
+
+<div id="api-info-block">
+<div class="api-level">
+  
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+  
+  
+    <div>
+    Also: 
+    
+      <a href="http://developer.android.com/reference/android/provider/package-summary.html">Android</a>
+    
+    </div>
+  
+
+</div>
+</div>
+
+<div id="jd-header">
+  package
+  <h1>android.provider</h1>
+</div><!-- end header -->
+
+<div id="naMessage"></div>
+
+<div id="jd-content" class="api apilevel-4.20">
+
+
+
+
+
+
+  
+    <h2>Interfaces</h2>
+    <div class="jd-sumtable">
+    
+  <table class="jd-sumtable-expando">
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/Checkin.Crashes.html">Checkin.Crashes</a></td>
+              <td class="jd-descrcol" width="100%">The crashes table is a log of crash reports, kept separate from the
+ general event log because crashes are large, important, and bursty.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/Checkin.Events.html">Checkin.Events</a></td>
+              <td class="jd-descrcol" width="100%">The events table is a log of important timestamped occurrences.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/Checkin.Properties.html">Checkin.Properties</a></td>
+              <td class="jd-descrcol" width="100%">The properties table is a set of tagged values sent with every checkin.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/Checkin.Stats.html">Checkin.Stats</a></td>
+              <td class="jd-descrcol" width="100%">The stats table is a list of counter values indexed by a tag name.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/Checkin.TriggerIntent.html">Checkin.TriggerIntent</a></td>
+              <td class="jd-descrcol" width="100%">Intents with this action cause a checkin attempt.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/htcCheckin.Crashes.html">htcCheckin.Crashes</a></td>
+              <td class="jd-descrcol" width="100%">The crashes table is a log of crash reports, kept separate from the
+ general event log because crashes are large, important, and bursty.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/htcCheckin.Events.html">htcCheckin.Events</a></td>
+              <td class="jd-descrcol" width="100%">The events table is a log of important timestamped occurrences.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/htcCheckin.IntentAction.html">htcCheckin.IntentAction</a></td>
+              <td class="jd-descrcol" width="100%">Intents with this action cause a checkin attempt.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/htcCheckin.Message.html">htcCheckin.Message</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/htcCheckin.Properties.html">htcCheckin.Properties</a></td>
+              <td class="jd-descrcol" width="100%">The properties table is a set of tagged values sent with every checkin.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/htcCheckin.Stats.html">htcCheckin.Stats</a></td>
+              <td class="jd-descrcol" width="100%">The stats table is a list of counter values indexed by a tag name.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.DefaultAction.html">HtcContactsContract.DefaultAction</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcMessages.HtcPendingMsgColumns.html">HtcMessages.HtcPendingMsgColumns</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.SocialNetworkColumns.html">HtcUnionContact.SocialNetworkColumns</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+  </table>
+    </div>
+  
+
+
+  
+    <h2>Classes</h2>
+    <div class="jd-sumtable">
+    
+  <table class="jd-sumtable-expando">
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/Checkin.html">Checkin</a></td>
+              <td class="jd-descrcol" width="100%">Contract class for the checkin provider, used to store events and
+ statistics that will be uploaded to a checkin server eventually.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/htcCheckin.html">htcCheckin</a></td>
+              <td class="jd-descrcol" width="100%">Contract class for checkin provider.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.html">HtcContactsContract</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.BALCKLIST.html">HtcContactsContract.BALCKLIST</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.BLACKLIST_PASSWORD.html">HtcContactsContract.BLACKLIST_PASSWORD</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.BLOCKED_NUMBER.html">HtcContactsContract.BLOCKED_NUMBER</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.BLOCKED_SIM.html">HtcContactsContract.BLOCKED_SIM</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.CallLogExt.html">HtcContactsContract.CallLogExt</a></td>
+              <td class="jd-descrcol" width="100%">Definition for call log's extension table.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.CommonDataKinds.html">HtcContactsContract.CommonDataKinds</a></td>
+              <td class="jd-descrcol" width="100%">Container for definitions of common data types stored in the ContactsContract.Data
+ table.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.CommonDataKinds.Email.html">HtcContactsContract.CommonDataKinds.Email</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.CommonDataKinds.Phone.html">HtcContactsContract.CommonDataKinds.Phone</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.CommonDataKinds.StructuredName.html">HtcContactsContract.CommonDataKinds.StructuredName</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.Contacts.html">HtcContactsContract.Contacts</a></td>
+              <td class="jd-descrcol" width="100%">Extension for the contacts table operation in ContactsContract, which
+ contains additional account merge information
+&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.Diverted.html">HtcContactsContract.Diverted</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.EventInstance.html">HtcContactsContract.EventInstance</a></td>
+              <td class="jd-descrcol" width="100%">Definition for HTC event instance table.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.Frequency.html">HtcContactsContract.Frequency</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.Groups.html">HtcContactsContract.Groups</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.HtcEvent.html">HtcContactsContract.HtcEvent</a></td>
+              <td class="jd-descrcol" width="100%">Common data definition for HTC event
+&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.HtcStructuredName.html">HtcContactsContract.HtcStructuredName</a></td>
+              <td class="jd-descrcol" width="100%">Common data definition for HTC name
+&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.Intent.html">HtcContactsContract.Intent</a></td>
+              <td class="jd-descrcol" width="100%">Contains helper classes used to create or manage <code><a href="http://developer.android.com/reference/android/content/Intent.html">Intents</a></code>
+ that involve contacts htc value added
+&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.Intent.UI.html">HtcContactsContract.Intent.UI</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.IpDial.html">HtcContactsContract.IpDial</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.Link.html">HtcContactsContract.Link</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.SIMContacts.html">HtcContactsContract.SIMContacts</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.SpeedDial.html">HtcContactsContract.SpeedDial</a></td>
+              <td class="jd-descrcol" width="100%">Definition for speed dial table.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.SuggestException.html">HtcContactsContract.SuggestException</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.Suggestion.html">HtcContactsContract.Suggestion</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.ThumbnailsSequence.html">HtcContactsContract.ThumbnailsSequence</a></td>
+              <td class="jd-descrcol" width="100%">Definition for thumbnail sequence table.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.UnknownContact.html">HtcContactsContract.UnknownContact</a></td>
+              <td class="jd-descrcol" width="100%">This Utility define constant for unknown contact....&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.VIP.html">HtcContactsContract.VIP</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcContactsContract.VIP_SIM.html">HtcContactsContract.VIP_SIM</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcMessages.html">HtcMessages</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcMessages.HtcSms.html">HtcMessages.HtcSms</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcMessages.HtcSms.PendingMsg.html">HtcMessages.HtcSms.PendingMsg</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.html">HtcUnionContact</a></td>
+              <td class="jd-descrcol" width="100%">The Contacts provider stores all information about contacts.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.AllContacts.html">HtcUnionContact.AllContacts</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.Config.html">HtcUnionContact.Config</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.ContactMethodInfo.html">HtcUnionContact.ContactMethodInfo</a></td>
+              <td class="jd-descrcol" width="100%">Contains helper classes used for ContactMethodInfo
+&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.ContactUtils.html">HtcUnionContact.ContactUtils</a></td>
+              <td class="jd-descrcol" width="100%">Utilities for Contacts
+&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.Group.html">HtcUnionContact.Group</a></td>
+              <td class="jd-descrcol" width="100%">Contains helper classes used for ContactMethodInfo
+&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.HtcArrayAdapter.html">HtcUnionContact.HtcArrayAdapter</a>&lt;E&gt;</td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.Intents.html">HtcUnionContact.Intents</a></td>
+              <td class="jd-descrcol" width="100%">Contains helper classes used to create or manage <code><a href="http://developer.android.com/reference/android/content/Intent.html">Intents</a></code>
+ that involve contacts.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.MyContactCard.html">HtcUnionContact.MyContactCard</a></td>
+              <td class="jd-descrcol" width="100%">Contains helper classes used for MyContactCard
+&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.PeopleInfo.html">HtcUnionContact.PeopleInfo</a></td>
+              <td class="jd-descrcol" width="100%">Contains helper classes used for PeopleInfo
+&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.PhoneInfo.html">HtcUnionContact.PhoneInfo</a></td>
+              <td class="jd-descrcol" width="100%">Contains helper classes used for PhoneInfo
+&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.SimContacts.html">HtcUnionContact.SimContacts</a></td>
+              <td class="jd-descrcol" width="100%">Contains helper classes used for SimContacts
+&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.SimpleContactInfo.html">HtcUnionContact.SimpleContactInfo</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.SmartDialing.html">HtcUnionContact.SmartDialing</a></td>
+              <td class="jd-descrcol" width="100%">Contains helper classes used for Smart Dialing
+&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.SpeedDial.html">HtcUnionContact.SpeedDial</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.Thumbnails.html">HtcUnionContact.Thumbnails</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+  </table>
+    </div>
+  
+
+
+  
+    <h2>Enums</h2>
+    <div class="jd-sumtable">
+    
+  <table class="jd-sumtable-expando">
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/Checkin.Events.Tag.html">Checkin.Events.Tag</a></td>
+              <td class="jd-descrcol" width="100%">Valid tag values.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/Checkin.Properties.Tag.html">Checkin.Properties.Tag</a></td>
+              <td class="jd-descrcol" width="100%">Valid tag values, to be extended as necessary.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/Checkin.Stats.Tag.html">Checkin.Stats.Tag</a></td>
+              <td class="jd-descrcol" width="100%">Valid tag values.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/htcCheckin.Events.Tag.html">htcCheckin.Events.Tag</a></td>
+              <td class="jd-descrcol" width="100%">Valid HTC tag values.&nbsp;</td>
+          </tr>
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/htcCheckin.Properties.Tag.html">htcCheckin.Properties.Tag</a></td>
+              <td class="jd-descrcol" width="100%">Valid tag values, to be extended as necessary.&nbsp;</td>
+          </tr>
+        <tr class=" api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/htcCheckin.Stats.Tag.html">htcCheckin.Stats.Tag</a></td>
+              <td class="jd-descrcol" width="100%">Valid tag values.&nbsp;</td>
+          </tr>
+  </table>
+    </div>
+  
+
+
+  
+    <h2>Exceptions</h2>
+    <div class="jd-sumtable">
+    
+  <table class="jd-sumtable-expando">
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../android/provider/HtcUnionContact.UnknowContactQueryURIException.html">HtcUnionContact.UnknowContactQueryURIException</a></td>
+              <td class="jd-descrcol" width="100%">&nbsp;</td>
+          </tr>
+  </table>
+    </div>
+  
+
+
+  
+
+
+<div id="footer">
+Generated by <a href="http://code.google.com/p/doclava/">Doclava</a>.
+</div> <!-- end footer -->
+
+</div><!-- end jd-content -->
+</div><!-- doc-content -->
+
+</div> <!-- end body-content --> 
+
+<script type="text/javascript">
+init(); /* initialize doclava-developer-docs.js */
+</script>
+
+</body>
+</html>

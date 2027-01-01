@@ -1,0 +1,5604 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+  <meta name="description" content="Javadoc API documentation." />
+
+<link rel="shortcut icon" type="image/x-icon" href="../../favicon.ico" />
+<title>
+
+  HtcCmasMessage - HTC SDK Addon APIs.
+
+
+</title>
+<link href="../../../assets/doclava-developer-docs.css" rel="stylesheet" type="text/css" />
+<link href="../../../assets/customizations.css" rel="stylesheet" type="text/css" />
+<script src="../../../assets/search_autocomplete.js" type="text/javascript"></script>
+<script src="../../../assets/jquery-resizable.min.js" type="text/javascript"></script>
+<script src="../../../assets/doclava-developer-docs.js" type="text/javascript"></script>
+<script src="../../../assets/prettify.js" type="text/javascript"></script>
+<script type="text/javascript">
+  setToRoot("../../", "../../../assets/");
+</script>
+<script src="../../../assets/doclava-developer-reference.js" type="text/javascript"></script>
+<script src="../../../assets/navtree_data.js" type="text/javascript"></script>
+<script src="../../../assets/customizations.js" type="text/javascript"></script>
+<noscript>
+  <style type="text/css">
+    html,body{overflow:auto;}
+    #body-content{position:relative; top:0;}
+    #doc-content{overflow:visible;border-left:3px solid #666;}
+    #side-nav{padding:0;}
+    #side-nav .toggle-list ul {display:block;}
+    #resize-packages-nav{border-bottom:3px solid #666;}
+  </style>
+</noscript>
+</head>
+
+<body class="4.20">
+
+<div id="header">
+    <div id="headerLeft">
+    
+    </div>
+    <div id="headerRight">
+      
+  <div id="search" >
+      <div id="searchForm">
+          <form accept-charset="utf-8" class="gsc-search-box" 
+                onsubmit="return submit_search()">
+            <table class="gsc-search-box" cellpadding="0" cellspacing="0"><tbody>
+                <tr>
+                  <td class="gsc-input">
+                    <input id="search_autocomplete" class="gsc-input" type="text" size="33" autocomplete="off"
+                      title="search developer docs" name="q"
+                      value="search developer docs"
+                      onFocus="search_focus_changed(this, true)"
+                      onBlur="search_focus_changed(this, false)"
+                      onkeydown="return search_changed(event, true, '../../')"
+                      onkeyup="return search_changed(event, false, '../../')" />
+                  <div id="search_filtered_div" class="no-display">
+                      <table id="search_filtered" cellspacing=0>
+                      </table>
+                  </div>
+                  </td>
+                  <td class="gsc-search-button">
+                    <input type="submit" value="Search" title="search" id="search-button" class="gsc-search-button" />
+                  </td>
+                  <td class="gsc-clear-button">
+                    <div title="clear results" class="gsc-clear-button">&nbsp;</div>
+                  </td>
+                </tr></tbody>
+              </table>
+          </form>
+      </div><!-- searchForm -->
+  </div><!-- search -->
+      
+        
+  <div id="api-level-toggle">
+    <input type="checkbox" id="apiLevelCheckbox" onclick="toggleApiLevelSelector(this)" />
+    <label for="apiLevelCheckbox" class="disabled">Filter by API Level: </label>
+    <select id="apiLevelSelector">
+      <!-- option elements added by buildApiLevelSelector() -->
+    </select>
+  </div>
+  <script>
+   var SINCE_DATA = [ '2.0', '2.1', '2.2', '4.0', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '4.10', '4.11', '4.12', '4.20', '4.21' ];
+    
+    var SINCE_LABELS = [ '2.0', '2.1', '2.2', '4.0', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '4.10', '4.11', '4.12', '4.20', '4.21' ];
+    buildApiLevelSelector();
+    addLoadEvent(changeApiLevel);
+  </script>
+
+
+      
+    </div>
+</div><!-- header -->
+
+
+  <div class="g-section g-tpl-240" id="body-content">
+    <div class="g-unit g-first side-nav-resizable" id="side-nav">
+      <div id="swapper">
+        <div id="nav-panels">
+          <div id="resize-packages-nav">
+            <div id="packages-nav">
+              <div id="index-links"><nobr>
+                <a href="../../packages.html"  >Package Index</a> | 
+                <a href="../../classes.html" >Class Index</a></nobr>
+              </div>
+              <ul>
+                
+    <li class="api apilevel-2.0">
+  <a href="../../android/package-summary.html">android</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/app/package-summary.html">android.app</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/database/sqlite/package-summary.html">android.database.sqlite</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/media/audiofx/package-summary.html">android.media.audiofx</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/net/package-summary.html">android.net</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/net/cw/package-summary.html">android.net.cw</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/os/package-summary.html">android.os</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/provider/package-summary.html">android.provider</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/server/data/package-summary.html">android.server.data</a></li>
+    <li class="selected api apilevel-4.20">
+  <a href="../../android/telephony/package-summary.html">android.telephony</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/text/method/package-summary.html">android.text.method</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/text/style/package-summary.html">android.text.style</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/view/package-summary.html">android.view</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/webkit/package-summary.html">android.webkit</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/widget/package-summary.html">android.widget</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/package-summary.html">com.android.internal.telephony</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/cat/package-summary.html">com.android.internal.telephony.cat</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/cdma/package-summary.html">com.android.internal.telephony.cdma</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/gsm/package-summary.html">com.android.internal.telephony.gsm</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/htcims/package-summary.html">com.android.internal.telephony.htcims</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/google/android/net/package-summary.html">com.google.android.net</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/app/package-summary.html">com.htc.app</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/app/admin/package-summary.html">com.htc.app.admin</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/consts/package-summary.html">com.htc.consts</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/content/package-summary.html">com.htc.content</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/customization/package-summary.html">com.htc.customization</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/dialog/package-summary.html">com.htc.dialog</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/dlnainterface/package-summary.html">com.htc.dlnainterface</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/encrypt/package-summary.html">com.htc.encrypt</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/encrypt/tool/package-summary.html">com.htc.encrypt.tool</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/extension/package-summary.html">com.htc.extension</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/fragment/app/package-summary.html">com.htc.fragment.app</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/fragment/content/package-summary.html">com.htc.fragment.content</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/fragment/widget/package-summary.html">com.htc.fragment.widget</a></li>
+    <li class="api apilevel-4.2">
+  <a href="../../com/htc/graphic/package-summary.html">com.htc.graphic</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/htcjavaflag/package-summary.html">com.htc.htcjavaflag</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/package-summary.html">com.htc.lockscreen</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/idlescreen/package-summary.html">com.htc.lockscreen.fusion.idlescreen</a></li>
+    <li class="api apilevel-">
+  <a href="../../com/htc/lockscreen/fusion/open/package-summary.html">com.htc.lockscreen.fusion.open</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/view/package-summary.html">com.htc.lockscreen.fusion.view</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/widget/package-summary.html">com.htc.lockscreen.fusion.widget</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/widget/ctrl/package-summary.html">com.htc.lockscreen.fusion.widget.ctrl</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/widget/sense35/package-summary.html">com.htc.lockscreen.fusion.widget.sense35</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/idlescreen/package-summary.html">com.htc.lockscreen.idlescreen</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/idlescreen/phonecall/package-summary.html">com.htc.lockscreen.idlescreen.phonecall</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/idlescreen/pub/package-summary.html">com.htc.lockscreen.idlescreen.pub</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/keyboard/package-summary.html">com.htc.lockscreen.keyboard</a></li>
+    <li class="api apilevel-4.5">
+  <a href="../../com/htc/lockscreen/music/package-summary.html">com.htc.lockscreen.music</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/ntf/package-summary.html">com.htc.lockscreen.ntf</a></li>
+    <li class="api apilevel-">
+  <a href="../../com/htc/lockscreen/open/phone/package-summary.html">com.htc.lockscreen.open.phone</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/pub/package-summary.html">com.htc.lockscreen.pub</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/reminder/package-summary.html">com.htc.lockscreen.reminder</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/telephony/package-summary.html">com.htc.lockscreen.telephony</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/view/package-summary.html">com.htc.lockscreen.view</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/widget/package-summary.html">com.htc.lockscreen.widget</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/net/package-summary.html">com.htc.net</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/net/FourG/package-summary.html">com.htc.net.FourG</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/net/wimax/package-summary.html">com.htc.net.wimax</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/notification/package-summary.html">com.htc.notification</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/engine/package-summary.html">com.htc.painting.engine</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/engine/render/package-summary.html">com.htc.painting.engine.render</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/engine/stroke/package-summary.html">com.htc.painting.engine.stroke</a></li>
+    <li class="api apilevel-4.2">
+  <a href="../../com/htc/painting/pal/package-summary.html">com.htc.painting.pal</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu/package-summary.html">com.htc.painting.penmenu</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu/highlight/package-summary.html">com.htc.painting.penmenu.highlight</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu15/package-summary.html">com.htc.painting.penmenu15</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu15/view/package-summary.html">com.htc.painting.penmenu15.view</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/tool/pen/package-summary.html">com.htc.painting.tool.pen</a></li>
+    <li class="api apilevel-4.1">
+  <a href="../../com/htc/pen/package-summary.html">com.htc.pen</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/profileflag/package-summary.html">com.htc.profileflag</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/provider/package-summary.html">com.htc.provider</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/quickselection/package-summary.html">com.htc.quickselection</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/res/package-summary.html">com.htc.res</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/service/package-summary.html">com.htc.service</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/textselection/package-summary.html">com.htc.textselection</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/tracker/package-summary.html">com.htc.tracker</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/urlshorten/package-summary.html">com.htc.urlshorten</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/util/package-summary.html">com.htc.util</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/backup/package-summary.html">com.htc.util.backup</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/htcresutil/package-summary.html">com.htc.util.htcresutil</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/res/package-summary.html">com.htc.util.res</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/skin/package-summary.html">com.htc.util.skin</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/utils/perf/package-summary.html">com.htc.utils.perf</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/version/package-summary.html">com.htc.version</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/package-summary.html">com.htc.view</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/animation/package-summary.html">com.htc.view.animation</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/table/package-summary.html">com.htc.view.table</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/util/package-summary.html">com.htc.view.util</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/widget/package-summary.html">com.htc.widget</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/widget/internal/package-summary.html">com.htc.widget.internal</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/kddi/android/internal/telephony/cdma/package-summary.html">com.kddi.android.internal.telephony.cdma</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/kddi/android/internal/telephony/cdma/sms/package-summary.html">com.kddi.android.internal.telephony.cdma.sms</a></li>
+              </ul><br/>
+            </div> <!-- end packages -->
+          </div> <!-- end resize-packages -->
+          <div id="classes-nav">
+            <ul>
+              
+              
+    <li><h2>Classes</h2>
+      <ul>
+          <li class="selected api apilevel-4.20"><a href="../../android/telephony/HtcCmasMessage.html">HtcCmasMessage</a></li>
+      </ul>
+    </li>
+              
+              
+              
+              
+            </ul><br/>
+          </div><!-- end classes -->
+        </div><!-- end nav-panels -->
+        <div id="nav-tree" style="display:none">
+          <div id="index-links"><nobr>
+            <a href="../../packages.html"  >Package Index</a> | 
+            <a href="../../classes.html" >Class Index</a></nobr>
+          </div>
+        </div><!-- end nav-tree -->
+      </div><!-- end swapper -->
+    </div> <!-- end side-nav -->
+    <script>
+      if (!isMobile) {
+        $("<a href='#' id='nav-swap' onclick='swapNav();return false;' style='font-size:10px;line-height:9px;margin-left:1em;text-decoration:none;'><span id='tree-link'>Use Tree Navigation</span><span id='panel-link' style='display:none'>Use Panel Navigation</span></a>").appendTo("#side-nav");
+        chooseDefaultNav();
+        if ($("#nav-tree").is(':visible')) {
+          init_default_navtree("../../");
+        } else {
+          addLoadEvent(function() {
+            scrollIntoView("packages-nav");
+            scrollIntoView("classes-nav");
+          });
+        }
+        $("#swapper").css({borderBottom:"2px solid #aaa"});
+      } else {
+        swapNav(); // tree view should be used on mobile
+      }
+    </script>
+
+
+
+<div class="g-unit" id="doc-content">
+
+<div id="api-info-block">
+
+
+
+  
+   
+  
+  
+  
+  
+
+
+<div class="sum-details-links">
+
+
+Summary:
+
+
+
+
+
+  <a href="#constants">Constants</a>
+  
+
+
+
+  &#124; <a href="#lfields">Fields</a>
+  
+
+
+
+  &#124; <a href="#pubctors">Ctors</a>
+  
+
+
+
+  &#124; <a href="#pubmethods">Methods</a>
+  
+
+
+
+  &#124; <a href="#inhmethods">Inherited Methods</a>
+
+&#124; <a href="#" onclick="return toggleAllClassInherited()" id="toggleAllClassInherited">[Expand All]</a>
+
+</div><!-- end sum-details-links -->
+<div class="api-level">
+  
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+  
+  
+
+</div>
+</div><!-- end api-info-block -->
+
+
+<!-- ======== START OF CLASS DATA ======== -->
+
+<div id="jd-header">
+    public
+     
+     
+    
+    class
+<h1>HtcCmasMessage</h1>
+
+
+
+  
+    extends <a href="http://developer.android.com/reference/java/lang/Object.html">Object</a><br/>
+  
+  
+  
+
+  
+  
+  
+
+
+</div><!-- end header -->
+
+<div id="naMessage"></div>
+
+<div id="jd-content" class="api apilevel-4.20">
+<table class="jd-inheritance-table">
+
+
+    <tr>
+         	
+        <td colspan="2" class="jd-inheritance-class-cell"><a href="http://developer.android.com/reference/java/lang/Object.html">java.lang.Object</a></td>
+    </tr>
+    
+
+    <tr>
+        
+            <td class="jd-inheritance-space">&nbsp;&nbsp;&nbsp;&#x21b3;</td>
+         	
+        <td colspan="1" class="jd-inheritance-class-cell">android.telephony.HtcCmasMessage</td>
+    </tr>
+    
+
+</table>
+
+
+
+
+<table class="jd-sumtable jd-sumtable-subclasses"><tr><td colspan="12" style="border:none;margin:0;padding:0;">
+
+  <a href="#" onclick="return toggleInherited(this, null)" id="subclasses-direct" class="jd-expando-trigger closed"
+          ><img id="subclasses-direct-trigger"
+          src="../../../assets/images/triangle-closed.png"
+          class="jd-expando-trigger-img" /></a>Known Direct Subclasses
+
+  <div id="subclasses-direct">
+      <div id="subclasses-direct-list"
+              class="jd-inheritedlinks"
+              
+              >
+          
+            
+              <a href="../../com/android/internal/telephony/CmasMessage.html">CmasMessage</a>
+            
+          
+      </div>
+      <div id="subclasses-direct-summary"
+              style="display: none;"
+              >
+  <table class="jd-sumtable-expando">
+        <tr class="alt-color api apilevel-4.20" >
+              <td class="jd-linkcol"><a href="../../com/android/internal/telephony/CmasMessage.html">CmasMessage</a></td>
+              <td class="jd-descrcol" width="100%">Ausmus 20111021 for unbundle
+
+
+
+&nbsp;</td>
+          </tr>
+  </table>
+      </div>
+  </div>
+</td></tr></table>
+
+
+
+
+<div class="jd-descr">
+
+
+
+
+
+
+</div><!-- jd-descr -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="jd-descr">
+
+
+<h2>Summary</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- =========== ENUM CONSTANT SUMMARY =========== -->
+<table id="constants" class="jd-sumtable"><tr><th colspan="12">Constants</th></tr>
+
+
+    
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#CERTAINTY_LIKELY">CERTAINTY_LIKELY</a></td>
+        <td class="jd-descrcol" width="100%"></td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#CERTAINTY_OBSERVED">CERTAINTY_OBSERVED</a></td>
+        <td class="jd-descrcol" width="100%">CMAE_certainty Encoding of E_RECORD_TYPE type 1 elements.</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#FORMAT_CDMA">FORMAT_CDMA</a></td>
+        <td class="jd-descrcol" width="100%"></td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#FORMAT_GSM">FORMAT_GSM</a></td>
+        <td class="jd-descrcol" width="100%"></td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#FORMAT_UNKNOWN">FORMAT_UNKNOWN</a></td>
+        <td class="jd-descrcol" width="100%"></td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#SEVERITY_EXTREME">SEVERITY_EXTREME</a></td>
+        <td class="jd-descrcol" width="100%">CMAE_severity Encoding of E_RECORD_TYPE type 1 elements.</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#SEVERITY_SEVERE">SEVERITY_SEVERE</a></td>
+        <td class="jd-descrcol" width="100%"></td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#URGENCY_EXPECTED">URGENCY_EXPECTED</a></td>
+        <td class="jd-descrcol" width="100%"></td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#URGENCY_IMMEDIATE">URGENCY_IMMEDIATE</a></td>
+        <td class="jd-descrcol" width="100%">CMAE_urgency Encoding of E_RECORD_TYPE type 1 elements.</td>
+    </tr>
+    
+    
+
+</table>
+
+
+
+
+
+
+
+<!-- =========== FIELD SUMMARY =========== -->
+<table id="lfields" class="jd-sumtable"><tr><th colspan="12">Fields</th></tr>
+
+
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#alertHandling">alertHandling</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          byte[]</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#alertText">alertText</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#alertTextStr">alertTextStr</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#category">category</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#certainty">certainty</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#charSetEncoding">charSetEncoding</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          boolean</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#charSetEncodingSet">charSetEncodingSet</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#cmasFormat">cmasFormat</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#cmasId">cmasId</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#cmasType">cmasType</a></td>
+          <td class="jd-descrcol" width="100%">CMAS type defined for Db.</td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          long</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#expiredMillis">expiredMillis</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#gs">gs</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#language">language</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          byte[]</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#mPdu">mPdu</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          <a href="http://developer.android.com/reference/android/telephony/SmsMessage.MessageClass.html">SmsMessage.MessageClass</a></nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#messageClass">messageClass</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#msgId">msgId</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#pageCount">pageCount</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#pageSeg">pageSeg</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#protocolVersion">protocolVersion</a></td>
+          <td class="jd-descrcol" width="100%">CDMA: CMAE_protocol_version
+</td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#responseType">responseType</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#severity">severity</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+      <tr class=" api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#sn">sn</a></td>
+          <td class="jd-descrcol" width="100%">GSM
+ (See 3GPP TS 23.041, 9.4.1.2 Message Parameter)
+</td>
+      </tr>
+      
+    
+      <tr class="alt-color api apilevel-4.20" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          int</nobr></td>
+          <td class="jd-linkcol"><a href="../../android/telephony/HtcCmasMessage.html#urgency">urgency</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+
+</table>
+
+
+
+
+
+
+
+<!-- ======== CONSTRUCTOR SUMMARY ======== -->
+<table id="pubctors" class="jd-sumtable"><tr><th colspan="12">Public Constructors</th></tr>
+
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            </nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#HtcCmasMessage()">HtcCmasMessage</a></span>()</nobr>
+        
+  </td></tr>
+
+
+
+</table>
+
+
+
+
+
+
+<!-- ========== METHOD SUMMARY =========== -->
+<table id="pubmethods" class="jd-sumtable"><tr><th colspan="12">Public Methods</th></tr>
+
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getAlertHandling()">getAlertHandling</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            byte[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getAlertText()">getAlertText</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getAlertTextStr()">getAlertTextStr</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCategory()">getCategory</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCertainty()">getCertainty</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCharSetEncoding()">getCharSetEncoding</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCmaeCategory(int, int)">getCmaeCategory</a></span>(int format, int cateId)</nobr>
+        
+        <div class="jd-descrdiv">CDMA ONLY.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCmaeCertainty(int)">getCmaeCertainty</a></span>(int cerId)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCmaeResponseType(int, int)">getCmaeResponseType</a></span>(int format, int respId)</nobr>
+        
+        <div class="jd-descrdiv">CDMA ONLY.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCmaeSeverity(int)">getCmaeSeverity</a></span>(int sevId)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCmaeUrgency(int)">getCmaeUrgency</a></span>(int urgId)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCmasFormat()">getCmasFormat</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCmasId()">getCmasId</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            <a href="../../android/telephony/HtcCmasMessage.html">HtcCmasMessage</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCmasMessage(int, byte[])">getCmasMessage</a></span>(int format, byte[] pdu)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getCmasType()">getCmasType</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            long</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getExpiredMillis()">getExpiredMillis</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getGs()">getGs</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getGsmAllCmasChannelCount()">getGsmAllCmasChannelCount</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getGsmAllCmasChannelListStr()">getGsmAllCmasChannelListStr</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            int[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getGsmCmasChannelList(int)">getGsmCmasChannelList</a></span>(int c_type)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getGsmCmasChannelListStr(int)">getGsmCmasChannelListStr</a></span>(int c_type)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getLanguage()">getLanguage</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/android/telephony/SmsMessage.MessageClass.html">SmsMessage.MessageClass</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getMessageClass()">getMessageClass</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getMsgId()">getMsgId</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getPageCount()">getPageCount</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getPageSeg()">getPageSeg</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            byte[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getPdu()">getPdu</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getProtocolVersion()">getProtocolVersion</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getResponseType()">getResponseType</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getSeverity()">getSeverity</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getSn()">getSn</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#getUrgency()">getUrgency</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#isCharSetEncodingSet()">isCharSetEncodingSet</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            static
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#isGsmCmas(int)">isGsmCmas</a></span>(int msgId)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#parseGsmPdu(byte[])">parseGsmPdu</a></span>(byte[] pdu)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setAlertHandling(int)">setAlertHandling</a></span>(int alertHandling)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setAlertText(byte[])">setAlertText</a></span>(byte[] alertText)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setAlertTextStr(java.lang.String)">setAlertTextStr</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> alertTextStr)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setCategory(int)">setCategory</a></span>(int category)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setCertainty(int)">setCertainty</a></span>(int certainty)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setCharSetEncoding(int)">setCharSetEncoding</a></span>(int charSetEncoding)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setCharSetEncodingSet(boolean)">setCharSetEncodingSet</a></span>(boolean charSetEncodingSet)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setCmasFormat(int)">setCmasFormat</a></span>(int cmasFormat)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setCmasId(int)">setCmasId</a></span>(int cmasId)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setExpiredMillis(long)">setExpiredMillis</a></span>(long expiredMillis)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setGs(int)">setGs</a></span>(int gs)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setLanguage(int)">setLanguage</a></span>(int language)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setMessageClass(android.telephony.SmsMessage.MessageClass)">setMessageClass</a></span>(<a href="http://developer.android.com/reference/android/telephony/SmsMessage.MessageClass.html">SmsMessage.MessageClass</a> messageClass)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setMsgId(int)">setMsgId</a></span>(int msgId)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setPageCount(int)">setPageCount</a></span>(int pageCount)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setPageSeg(int)">setPageSeg</a></span>(int pageSeg)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setProtocolVersion(int)">setProtocolVersion</a></span>(int protocolVersion)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setResponseType(int)">setResponseType</a></span>(int responseType)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setSeverity(int)">setSeverity</a></span>(int severity)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setSn(int)">setSn</a></span>(int sn)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setUrgency(int)">setUrgency</a></span>(int urgency)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/telephony/HtcCmasMessage.html#setmPdu(byte[])">setmPdu</a></span>(byte[] mPdu)</nobr>
+        
+  </td></tr>
+
+
+
+</table>
+
+
+
+
+
+
+
+<!-- ========== METHOD SUMMARY =========== -->
+<table id="inhmethods" class="jd-sumtable"><tr><th>
+  <a href="#" class="toggle-all" onclick="return toggleAllInherited(this, null)">[Expand]</a>
+  <div style="clear:left;">Inherited Methods</div></th></tr>
+
+
+<tr class="api apilevel-" >
+<td colspan="12">
+  <a href="#" onclick="return toggleInherited(this, null)" id="inherited-methods-java.lang.Object" class="jd-expando-trigger closed"
+          ><img id="inherited-methods-java.lang.Object-trigger"
+          src="../../../assets/images/triangle-closed.png"
+          class="jd-expando-trigger-img" /></a>
+From class
+
+  <a href="http://developer.android.com/reference/java/lang/Object.html">java.lang.Object</a>
+
+<div id="inherited-methods-java.lang.Object">
+  <div id="inherited-methods-java.lang.Object-list"
+        class="jd-inheritedlinks">
+  </div>
+  <div id="inherited-methods-java.lang.Object-summary" style="display: none;">
+    <table class="jd-sumtable-expando">
+    
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/Object.html">Object</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">clone</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">equals</span>(<a href="http://developer.android.com/reference/java/lang/Object.html">Object</a> arg0)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">finalize</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/Class.html">Class</a>&lt;?&gt;</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">getClass</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">hashCode</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">notify</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">notifyAll</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">toString</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>(long arg0, int arg1)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>(long arg0)</nobr>
+        
+  </td></tr>
+
+
+</table>
+  </div>
+</div>
+</td></tr>
+
+
+</table>
+
+
+</div><!-- jd-descr (summary) -->
+
+<!-- Details -->
+
+
+
+
+
+
+
+
+<!-- XML Attributes -->
+
+
+<!-- Enum Values -->
+
+
+<!-- Constants -->
+
+
+<!-- ========= ENUM CONSTANTS DETAIL ======== -->
+<h2>Constants</h2>
+
+
+
+
+<A NAME="CERTAINTY_LIKELY"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+        final 
+        int
+      </span>
+        CERTAINTY_LIKELY
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+        <div class="jd-tagdata">
+        <span class="jd-tagtitle">Constant Value: </span>
+        <span>
+            
+                1
+                (0x00000001)
+            
+        </span>
+        </div>
+    
+    </div>
+</div>
+
+
+
+<A NAME="CERTAINTY_OBSERVED"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+        final 
+        int
+      </span>
+        CERTAINTY_OBSERVED
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>CMAE_certainty Encoding of E_RECORD_TYPE type 1 elements.  
+ (See TIA-1149-0-1, Table 4-8)
+ [leverage to GSM]
+</p></div>
+
+    
+        <div class="jd-tagdata">
+        <span class="jd-tagtitle">Constant Value: </span>
+        <span>
+            
+                0
+                (0x00000000)
+            
+        </span>
+        </div>
+    
+    </div>
+</div>
+
+
+
+<A NAME="FORMAT_CDMA"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+        final 
+        int
+      </span>
+        FORMAT_CDMA
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+        <div class="jd-tagdata">
+        <span class="jd-tagtitle">Constant Value: </span>
+        <span>
+            
+                2
+                (0x00000002)
+            
+        </span>
+        </div>
+    
+    </div>
+</div>
+
+
+
+<A NAME="FORMAT_GSM"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+        final 
+        int
+      </span>
+        FORMAT_GSM
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+        <div class="jd-tagdata">
+        <span class="jd-tagtitle">Constant Value: </span>
+        <span>
+            
+                1
+                (0x00000001)
+            
+        </span>
+        </div>
+    
+    </div>
+</div>
+
+
+
+<A NAME="FORMAT_UNKNOWN"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+        final 
+        int
+      </span>
+        FORMAT_UNKNOWN
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+        <div class="jd-tagdata">
+        <span class="jd-tagtitle">Constant Value: </span>
+        <span>
+            
+                0
+                (0x00000000)
+            
+        </span>
+        </div>
+    
+    </div>
+</div>
+
+
+
+<A NAME="SEVERITY_EXTREME"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+        final 
+        int
+      </span>
+        SEVERITY_EXTREME
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>CMAE_severity Encoding of E_RECORD_TYPE type 1 elements.  
+ (See TIA-1149-0-1, Table 4-6)
+ [leverage to GSM]
+</p></div>
+
+    
+        <div class="jd-tagdata">
+        <span class="jd-tagtitle">Constant Value: </span>
+        <span>
+            
+                0
+                (0x00000000)
+            
+        </span>
+        </div>
+    
+    </div>
+</div>
+
+
+
+<A NAME="SEVERITY_SEVERE"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+        final 
+        int
+      </span>
+        SEVERITY_SEVERE
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+        <div class="jd-tagdata">
+        <span class="jd-tagtitle">Constant Value: </span>
+        <span>
+            
+                1
+                (0x00000001)
+            
+        </span>
+        </div>
+    
+    </div>
+</div>
+
+
+
+<A NAME="URGENCY_EXPECTED"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+        final 
+        int
+      </span>
+        URGENCY_EXPECTED
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+        <div class="jd-tagdata">
+        <span class="jd-tagtitle">Constant Value: </span>
+        <span>
+            
+                1
+                (0x00000001)
+            
+        </span>
+        </div>
+    
+    </div>
+</div>
+
+
+
+<A NAME="URGENCY_IMMEDIATE"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+        final 
+        int
+      </span>
+        URGENCY_IMMEDIATE
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>CMAE_urgency Encoding of E_RECORD_TYPE type 1 elements.  
+ (See TIA-1149-0-1, Table 4-7)
+ [leverage to GSM]
+</p></div>
+
+    
+        <div class="jd-tagdata">
+        <span class="jd-tagtitle">Constant Value: </span>
+        <span>
+            
+                0
+                (0x00000000)
+            
+        </span>
+        </div>
+    
+    </div>
+</div>
+
+
+
+
+<!-- Fields -->
+
+
+<!-- ========= FIELD DETAIL ======== -->
+<h2>Fields</h2>
+
+
+
+
+<A NAME="alertHandling"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        alertHandling
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="alertText"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        byte[]
+      </span>
+        alertText
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="alertTextStr"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+        alertTextStr
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="category"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        category
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="certainty"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        certainty
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="charSetEncoding"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        charSetEncoding
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="charSetEncodingSet"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        boolean
+      </span>
+        charSetEncodingSet
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="cmasFormat"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        cmasFormat
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="cmasId"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        cmasId
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="cmasType"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        cmasType
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>CMAS type defined for Db.
+ {android.provider.Telephony.Sms#CMAS_TYPE_UNKNOWN},
+ {android.provider.Telephony.Sms#CMAS_TYPE_PRESIDENTIAL}
+ ...
+</p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="expiredMillis"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        long
+      </span>
+        expiredMillis
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="gs"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        gs
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="language"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        language
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="mPdu"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        byte[]
+      </span>
+        mPdu
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="messageClass"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        <a href="http://developer.android.com/reference/android/telephony/SmsMessage.MessageClass.html">SmsMessage.MessageClass</a>
+      </span>
+        messageClass
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="msgId"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        msgId
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="pageCount"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        pageCount
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="pageSeg"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        pageSeg
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="protocolVersion"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        protocolVersion
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>CDMA: CMAE_protocol_version
+</p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="responseType"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        responseType
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="severity"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        severity
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="sn"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        sn
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>GSM
+ (See 3GPP TS 23.041, 9.4.1.2 Message Parameter)
+</p></div>
+
+    
+    </div>
+</div>
+
+
+
+<A NAME="urgency"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+         
+        int
+      </span>
+        urgency
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+
+<!-- Public ctors -->
+
+
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+<h2>Public Constructors</h2>
+
+
+
+<A NAME="HtcCmasMessage()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        
+      </span>
+      <span class="sympad">HtcCmasMessage</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+<!-- Protected ctors -->
+
+
+
+<!-- ========= METHOD DETAIL ======== -->
+<!-- Public methdos -->
+
+<h2>Public Methods</h2>
+
+
+
+<A NAME="getAlertHandling()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getAlertHandling</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the alertHandling
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getAlertText()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        byte[]
+      </span>
+      <span class="sympad">getAlertText</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the alertText
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getAlertTextStr()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">getAlertTextStr</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the alertTextStr
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getCategory()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getCategory</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the category
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getCertainty()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getCertainty</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the certainty
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getCharSetEncoding()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getCharSetEncoding</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the charSetEncoding
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getCmaeCategory(int, int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">getCmaeCategory</span>
+      <span class="normal">(int format, int cateId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>CDMA ONLY.
+ (See TIA-1149-0-1, Table 4-4)</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>format</td>
+          <td>CMAS format. (CDMA or GSM)</td>
+        </tr>
+        <tr>
+          <th>cateId</td>
+          <td>CMAE_category id
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getCmaeCertainty(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">getCmaeCertainty</span>
+      <span class="normal">(int cerId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="getCmaeResponseType(int, int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">getCmaeResponseType</span>
+      <span class="normal">(int format, int respId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>CDMA ONLY.
+ (See TIA-1149-0-1, Table 4-5)</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>format</td>
+          <td>CMAS format. (CDMA or GSM)</td>
+        </tr>
+        <tr>
+          <th>respId</td>
+          <td>CMAE_response_type id
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getCmaeSeverity(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">getCmaeSeverity</span>
+      <span class="normal">(int sevId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>sevId</td>
+          <td>severity id</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getCmaeUrgency(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">getCmaeUrgency</span>
+      <span class="normal">(int urgId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="getCmasFormat()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getCmasFormat</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the cmasFormat
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getCmasId()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getCmasId</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the cmasId
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getCmasMessage(int, byte[])"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        <a href="../../android/telephony/HtcCmasMessage.html">HtcCmasMessage</a>
+      </span>
+      <span class="sympad">getCmasMessage</span>
+      <span class="normal">(int format, byte[] pdu)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="getCmasType()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getCmasType</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>one value of CMAS type:
+ {android.provider.Telephony.Sms#CMAS_TYPE_UNKNOWN},
+ {android.provider.Telephony.Sms#CMAS_TYPE_PRESIDENTIAL}
+ and so on
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getExpiredMillis()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        long
+      </span>
+      <span class="sympad">getExpiredMillis</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the expiredMillis
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getGs()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getGs</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the gs
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getGsmAllCmasChannelCount()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getGsmAllCmasChannelCount</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="getGsmAllCmasChannelListStr()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">getGsmAllCmasChannelListStr</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="getGsmCmasChannelList(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        int[]
+      </span>
+      <span class="sympad">getGsmCmasChannelList</span>
+      <span class="normal">(int c_type)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="getGsmCmasChannelListStr(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">getGsmCmasChannelListStr</span>
+      <span class="normal">(int c_type)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="getLanguage()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getLanguage</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the language
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getMessageClass()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/android/telephony/SmsMessage.MessageClass.html">SmsMessage.MessageClass</a>
+      </span>
+      <span class="sympad">getMessageClass</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the messageClass
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getMsgId()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getMsgId</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the msgId
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getPageCount()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getPageCount</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the pageCount
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getPageSeg()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getPageSeg</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the pageSeg
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getPdu()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        byte[]
+      </span>
+      <span class="sympad">getPdu</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the mPdu
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getProtocolVersion()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getProtocolVersion</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the protocolVersion
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getResponseType()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getResponseType</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the responseType
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getSeverity()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getSeverity</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the severity
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getSn()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getSn</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the sn
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="getUrgency()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">getUrgency</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the urgency
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="isCharSetEncodingSet()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">isCharSetEncodingSet</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>the charSetEncodingSet
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="isGsmCmas(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+        static 
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">isGsmCmas</span>
+      <span class="normal">(int msgId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="parseGsmPdu(byte[])"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">parseGsmPdu</span>
+      <span class="normal">(byte[] pdu)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="setAlertHandling(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setAlertHandling</span>
+      <span class="normal">(int alertHandling)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>alertHandling</td>
+          <td>the alertHandling to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setAlertText(byte[])"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setAlertText</span>
+      <span class="normal">(byte[] alertText)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>alertText</td>
+          <td>the alertText to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setAlertTextStr(java.lang.String)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setAlertTextStr</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> alertTextStr)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>alertTextStr</td>
+          <td>the alertTextStr to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setCategory(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setCategory</span>
+      <span class="normal">(int category)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>category</td>
+          <td>the category to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setCertainty(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setCertainty</span>
+      <span class="normal">(int certainty)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>certainty</td>
+          <td>the certainty to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setCharSetEncoding(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setCharSetEncoding</span>
+      <span class="normal">(int charSetEncoding)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>charSetEncoding</td>
+          <td>the charSetEncoding to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setCharSetEncodingSet(boolean)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setCharSetEncodingSet</span>
+      <span class="normal">(boolean charSetEncodingSet)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>charSetEncodingSet</td>
+          <td>the charSetEncodingSet to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setCmasFormat(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setCmasFormat</span>
+      <span class="normal">(int cmasFormat)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>cmasFormat</td>
+          <td>the cmasFormat to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setCmasId(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setCmasId</span>
+      <span class="normal">(int cmasId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>cmasId</td>
+          <td>the cmasId to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setExpiredMillis(long)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setExpiredMillis</span>
+      <span class="normal">(long expiredMillis)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>expiredMillis</td>
+          <td>the expiredMillis to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setGs(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setGs</span>
+      <span class="normal">(int gs)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>gs</td>
+          <td>the gs to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setLanguage(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setLanguage</span>
+      <span class="normal">(int language)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>language</td>
+          <td>the language to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setMessageClass(android.telephony.SmsMessage.MessageClass)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setMessageClass</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/telephony/SmsMessage.MessageClass.html">SmsMessage.MessageClass</a> messageClass)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>messageClass</td>
+          <td>the messageClass to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setMsgId(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setMsgId</span>
+      <span class="normal">(int msgId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>msgId</td>
+          <td>the msgId to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setPageCount(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setPageCount</span>
+      <span class="normal">(int pageCount)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>pageCount</td>
+          <td>the pageCount to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setPageSeg(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setPageSeg</span>
+      <span class="normal">(int pageSeg)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>pageSeg</td>
+          <td>the pageSeg to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setProtocolVersion(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setProtocolVersion</span>
+      <span class="normal">(int protocolVersion)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>protocolVersion</td>
+          <td>the protocolVersion to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setResponseType(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setResponseType</span>
+      <span class="normal">(int responseType)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>responseType</td>
+          <td>the responseType to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setSeverity(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setSeverity</span>
+      <span class="normal">(int severity)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>severity</td>
+          <td>the severity to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setSn(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setSn</span>
+      <span class="normal">(int sn)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>sn</td>
+          <td>the sn to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setUrgency(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setUrgency</span>
+      <span class="normal">(int urgency)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>urgency</td>
+          <td>the urgency to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setmPdu(byte[])"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setmPdu</span>
+      <span class="normal">(byte[] mPdu)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>mPdu</td>
+          <td>the mPdu to set
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- ========= METHOD DETAIL ======== -->
+
+
+
+<!-- ========= END OF CLASS DATA ========= -->
+<A NAME="navbar_top"></A>
+
+<div id="footer">
+Generated by <a href="http://code.google.com/p/doclava/">Doclava</a>.
+</div> <!-- end footer -->
+
+</div> <!-- jd-content -->
+
+</div><!-- end doc-content -->
+
+</div> <!-- end body-content --> 
+
+<script type="text/javascript">
+init(); /* initialize doclava-developer-docs.js */
+</script>
+
+</body>
+</html>

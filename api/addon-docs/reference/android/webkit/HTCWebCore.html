@@ -1,0 +1,3364 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+  <meta name="description" content="Javadoc API documentation." />
+
+<link rel="shortcut icon" type="image/x-icon" href="../../favicon.ico" />
+<title>
+
+  HTCWebCore - HTC SDK Addon APIs.
+
+
+</title>
+<link href="../../../assets/doclava-developer-docs.css" rel="stylesheet" type="text/css" />
+<link href="../../../assets/customizations.css" rel="stylesheet" type="text/css" />
+<script src="../../../assets/search_autocomplete.js" type="text/javascript"></script>
+<script src="../../../assets/jquery-resizable.min.js" type="text/javascript"></script>
+<script src="../../../assets/doclava-developer-docs.js" type="text/javascript"></script>
+<script src="../../../assets/prettify.js" type="text/javascript"></script>
+<script type="text/javascript">
+  setToRoot("../../", "../../../assets/");
+</script>
+<script src="../../../assets/doclava-developer-reference.js" type="text/javascript"></script>
+<script src="../../../assets/navtree_data.js" type="text/javascript"></script>
+<script src="../../../assets/customizations.js" type="text/javascript"></script>
+<noscript>
+  <style type="text/css">
+    html,body{overflow:auto;}
+    #body-content{position:relative; top:0;}
+    #doc-content{overflow:visible;border-left:3px solid #666;}
+    #side-nav{padding:0;}
+    #side-nav .toggle-list ul {display:block;}
+    #resize-packages-nav{border-bottom:3px solid #666;}
+  </style>
+</noscript>
+</head>
+
+<body class="4.20">
+
+<div id="header">
+    <div id="headerLeft">
+    
+    </div>
+    <div id="headerRight">
+      
+  <div id="search" >
+      <div id="searchForm">
+          <form accept-charset="utf-8" class="gsc-search-box" 
+                onsubmit="return submit_search()">
+            <table class="gsc-search-box" cellpadding="0" cellspacing="0"><tbody>
+                <tr>
+                  <td class="gsc-input">
+                    <input id="search_autocomplete" class="gsc-input" type="text" size="33" autocomplete="off"
+                      title="search developer docs" name="q"
+                      value="search developer docs"
+                      onFocus="search_focus_changed(this, true)"
+                      onBlur="search_focus_changed(this, false)"
+                      onkeydown="return search_changed(event, true, '../../')"
+                      onkeyup="return search_changed(event, false, '../../')" />
+                  <div id="search_filtered_div" class="no-display">
+                      <table id="search_filtered" cellspacing=0>
+                      </table>
+                  </div>
+                  </td>
+                  <td class="gsc-search-button">
+                    <input type="submit" value="Search" title="search" id="search-button" class="gsc-search-button" />
+                  </td>
+                  <td class="gsc-clear-button">
+                    <div title="clear results" class="gsc-clear-button">&nbsp;</div>
+                  </td>
+                </tr></tbody>
+              </table>
+          </form>
+      </div><!-- searchForm -->
+  </div><!-- search -->
+      
+        
+  <div id="api-level-toggle">
+    <input type="checkbox" id="apiLevelCheckbox" onclick="toggleApiLevelSelector(this)" />
+    <label for="apiLevelCheckbox" class="disabled">Filter by API Level: </label>
+    <select id="apiLevelSelector">
+      <!-- option elements added by buildApiLevelSelector() -->
+    </select>
+  </div>
+  <script>
+   var SINCE_DATA = [ '2.0', '2.1', '2.2', '4.0', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '4.10', '4.11', '4.12', '4.20', '4.21' ];
+    
+    var SINCE_LABELS = [ '2.0', '2.1', '2.2', '4.0', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '4.10', '4.11', '4.12', '4.20', '4.21' ];
+    buildApiLevelSelector();
+    addLoadEvent(changeApiLevel);
+  </script>
+
+
+      
+    </div>
+</div><!-- header -->
+
+
+  <div class="g-section g-tpl-240" id="body-content">
+    <div class="g-unit g-first side-nav-resizable" id="side-nav">
+      <div id="swapper">
+        <div id="nav-panels">
+          <div id="resize-packages-nav">
+            <div id="packages-nav">
+              <div id="index-links"><nobr>
+                <a href="../../packages.html"  >Package Index</a> | 
+                <a href="../../classes.html" >Class Index</a></nobr>
+              </div>
+              <ul>
+                
+    <li class="api apilevel-2.0">
+  <a href="../../android/package-summary.html">android</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/app/package-summary.html">android.app</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/database/sqlite/package-summary.html">android.database.sqlite</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/media/audiofx/package-summary.html">android.media.audiofx</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/net/package-summary.html">android.net</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/net/cw/package-summary.html">android.net.cw</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/os/package-summary.html">android.os</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/provider/package-summary.html">android.provider</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/server/data/package-summary.html">android.server.data</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/telephony/package-summary.html">android.telephony</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/text/method/package-summary.html">android.text.method</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/text/style/package-summary.html">android.text.style</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/view/package-summary.html">android.view</a></li>
+    <li class="selected api apilevel-4.20">
+  <a href="../../android/webkit/package-summary.html">android.webkit</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../android/widget/package-summary.html">android.widget</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/package-summary.html">com.android.internal.telephony</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/cat/package-summary.html">com.android.internal.telephony.cat</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/cdma/package-summary.html">com.android.internal.telephony.cdma</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/gsm/package-summary.html">com.android.internal.telephony.gsm</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/android/internal/telephony/htcims/package-summary.html">com.android.internal.telephony.htcims</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/google/android/net/package-summary.html">com.google.android.net</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/app/package-summary.html">com.htc.app</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/app/admin/package-summary.html">com.htc.app.admin</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/consts/package-summary.html">com.htc.consts</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/content/package-summary.html">com.htc.content</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/customization/package-summary.html">com.htc.customization</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/dialog/package-summary.html">com.htc.dialog</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/dlnainterface/package-summary.html">com.htc.dlnainterface</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/encrypt/package-summary.html">com.htc.encrypt</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/encrypt/tool/package-summary.html">com.htc.encrypt.tool</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/extension/package-summary.html">com.htc.extension</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/fragment/app/package-summary.html">com.htc.fragment.app</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/fragment/content/package-summary.html">com.htc.fragment.content</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/fragment/widget/package-summary.html">com.htc.fragment.widget</a></li>
+    <li class="api apilevel-4.2">
+  <a href="../../com/htc/graphic/package-summary.html">com.htc.graphic</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/htcjavaflag/package-summary.html">com.htc.htcjavaflag</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/package-summary.html">com.htc.lockscreen</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/idlescreen/package-summary.html">com.htc.lockscreen.fusion.idlescreen</a></li>
+    <li class="api apilevel-">
+  <a href="../../com/htc/lockscreen/fusion/open/package-summary.html">com.htc.lockscreen.fusion.open</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/view/package-summary.html">com.htc.lockscreen.fusion.view</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/widget/package-summary.html">com.htc.lockscreen.fusion.widget</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/widget/ctrl/package-summary.html">com.htc.lockscreen.fusion.widget.ctrl</a></li>
+    <li class="api apilevel-4.12">
+  <a href="../../com/htc/lockscreen/fusion/widget/sense35/package-summary.html">com.htc.lockscreen.fusion.widget.sense35</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/idlescreen/package-summary.html">com.htc.lockscreen.idlescreen</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/idlescreen/phonecall/package-summary.html">com.htc.lockscreen.idlescreen.phonecall</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/idlescreen/pub/package-summary.html">com.htc.lockscreen.idlescreen.pub</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/keyboard/package-summary.html">com.htc.lockscreen.keyboard</a></li>
+    <li class="api apilevel-4.5">
+  <a href="../../com/htc/lockscreen/music/package-summary.html">com.htc.lockscreen.music</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/ntf/package-summary.html">com.htc.lockscreen.ntf</a></li>
+    <li class="api apilevel-">
+  <a href="../../com/htc/lockscreen/open/phone/package-summary.html">com.htc.lockscreen.open.phone</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/pub/package-summary.html">com.htc.lockscreen.pub</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/reminder/package-summary.html">com.htc.lockscreen.reminder</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/telephony/package-summary.html">com.htc.lockscreen.telephony</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/view/package-summary.html">com.htc.lockscreen.view</a></li>
+    <li class="api apilevel-2.2">
+  <a href="../../com/htc/lockscreen/widget/package-summary.html">com.htc.lockscreen.widget</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/net/package-summary.html">com.htc.net</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/net/FourG/package-summary.html">com.htc.net.FourG</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/net/wimax/package-summary.html">com.htc.net.wimax</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/notification/package-summary.html">com.htc.notification</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/engine/package-summary.html">com.htc.painting.engine</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/engine/render/package-summary.html">com.htc.painting.engine.render</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/engine/stroke/package-summary.html">com.htc.painting.engine.stroke</a></li>
+    <li class="api apilevel-4.2">
+  <a href="../../com/htc/painting/pal/package-summary.html">com.htc.painting.pal</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu/package-summary.html">com.htc.painting.penmenu</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu/highlight/package-summary.html">com.htc.painting.penmenu.highlight</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu15/package-summary.html">com.htc.painting.penmenu15</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/painting/penmenu15/view/package-summary.html">com.htc.painting.penmenu15.view</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/painting/tool/pen/package-summary.html">com.htc.painting.tool.pen</a></li>
+    <li class="api apilevel-4.1">
+  <a href="../../com/htc/pen/package-summary.html">com.htc.pen</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/profileflag/package-summary.html">com.htc.profileflag</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/provider/package-summary.html">com.htc.provider</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/quickselection/package-summary.html">com.htc.quickselection</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/res/package-summary.html">com.htc.res</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/service/package-summary.html">com.htc.service</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/textselection/package-summary.html">com.htc.textselection</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/tracker/package-summary.html">com.htc.tracker</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/urlshorten/package-summary.html">com.htc.urlshorten</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../com/htc/util/package-summary.html">com.htc.util</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/backup/package-summary.html">com.htc.util.backup</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/htcresutil/package-summary.html">com.htc.util.htcresutil</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/res/package-summary.html">com.htc.util.res</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/util/skin/package-summary.html">com.htc.util.skin</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/utils/perf/package-summary.html">com.htc.utils.perf</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/version/package-summary.html">com.htc.version</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/package-summary.html">com.htc.view</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/animation/package-summary.html">com.htc.view.animation</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/table/package-summary.html">com.htc.view.table</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/view/util/package-summary.html">com.htc.view.util</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../com/htc/widget/package-summary.html">com.htc.widget</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/htc/widget/internal/package-summary.html">com.htc.widget.internal</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/kddi/android/internal/telephony/cdma/package-summary.html">com.kddi.android.internal.telephony.cdma</a></li>
+    <li class="api apilevel-4.20">
+  <a href="../../com/kddi/android/internal/telephony/cdma/sms/package-summary.html">com.kddi.android.internal.telephony.cdma.sms</a></li>
+              </ul><br/>
+            </div> <!-- end packages -->
+          </div> <!-- end resize-packages -->
+          <div id="classes-nav">
+            <ul>
+              
+    <li><h2>Interfaces</h2>
+      <ul>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/EditableWebView.OnContentChangedListener.html">EditableWebView.OnContentChangedListener</a></li>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/EditableWebView.OnImageSelectedListener.html">EditableWebView.OnImageSelectedListener</a></li>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/EditableWebView.OnOverScrollListener.html">EditableWebView.OnOverScrollListener</a></li>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/EditableWebView.OnScrollChangedListener.html">EditableWebView.OnScrollChangedListener</a></li>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/HTCDownloadListener.html">HTCDownloadListener</a></li>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/HtcQuickLookupWebView.WebViewLayoutChangedClient.html">HtcQuickLookupWebView.WebViewLayoutChangedClient</a></li>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/HTCWebCore.OnWebViewTabEffectListener.html">HTCWebCore.OnWebViewTabEffectListener</a></li>
+      </ul>
+    </li>
+              
+    <li><h2>Classes</h2>
+      <ul>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/EditableWebView.html">EditableWebView</a></li>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/EditableWebView.ImageInfo.html">EditableWebView.ImageInfo</a></li>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/GIFImageParser.html">GIFImageParser</a></li>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/HtcQuickLookupWebView.html">HtcQuickLookupWebView</a></li>
+          <li class="selected api apilevel-4.20"><a href="../../android/webkit/HTCWebCore.html">HTCWebCore</a></li>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/WebViewSelectionMethod.html">WebViewSelectionMethod</a></li>
+      </ul>
+    </li>
+              
+              
+    <li><h2>Enums</h2>
+      <ul>
+          <li class="api apilevel-4.20"><a href="../../android/webkit/WebViewSelectionMethod.SelectionMode.html">WebViewSelectionMethod.SelectionMode</a></li>
+      </ul>
+    </li>
+              
+              
+            </ul><br/>
+          </div><!-- end classes -->
+        </div><!-- end nav-panels -->
+        <div id="nav-tree" style="display:none">
+          <div id="index-links"><nobr>
+            <a href="../../packages.html"  >Package Index</a> | 
+            <a href="../../classes.html" >Class Index</a></nobr>
+          </div>
+        </div><!-- end nav-tree -->
+      </div><!-- end swapper -->
+    </div> <!-- end side-nav -->
+    <script>
+      if (!isMobile) {
+        $("<a href='#' id='nav-swap' onclick='swapNav();return false;' style='font-size:10px;line-height:9px;margin-left:1em;text-decoration:none;'><span id='tree-link'>Use Tree Navigation</span><span id='panel-link' style='display:none'>Use Panel Navigation</span></a>").appendTo("#side-nav");
+        chooseDefaultNav();
+        if ($("#nav-tree").is(':visible')) {
+          init_default_navtree("../../");
+        } else {
+          addLoadEvent(function() {
+            scrollIntoView("packages-nav");
+            scrollIntoView("classes-nav");
+          });
+        }
+        $("#swapper").css({borderBottom:"2px solid #aaa"});
+      } else {
+        swapNav(); // tree view should be used on mobile
+      }
+    </script>
+
+
+
+<div class="g-unit" id="doc-content">
+
+<div id="api-info-block">
+
+
+
+  
+   
+  
+  
+  
+  
+
+
+<div class="sum-details-links">
+
+
+Summary:
+
+  <a href="#nestedclasses">Nested Classes</a>
+  
+
+
+
+
+
+
+
+
+
+  &#124; <a href="#pubctors">Ctors</a>
+  
+
+
+
+  &#124; <a href="#pubmethods">Methods</a>
+  
+
+
+
+  &#124; <a href="#inhmethods">Inherited Methods</a>
+
+&#124; <a href="#" onclick="return toggleAllClassInherited()" id="toggleAllClassInherited">[Expand All]</a>
+
+</div><!-- end sum-details-links -->
+<div class="api-level">
+  
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+
+  
+  
+
+</div>
+</div><!-- end api-info-block -->
+
+
+<!-- ======== START OF CLASS DATA ======== -->
+
+<div id="jd-header">
+    public
+     
+     
+    
+    class
+<h1>HTCWebCore</h1>
+
+
+
+  
+    extends <a href="http://developer.android.com/reference/java/lang/Object.html">Object</a><br/>
+  
+  
+  
+
+  
+  
+  
+
+
+</div><!-- end header -->
+
+<div id="naMessage"></div>
+
+<div id="jd-content" class="api apilevel-4.20">
+<table class="jd-inheritance-table">
+
+
+    <tr>
+         	
+        <td colspan="2" class="jd-inheritance-class-cell"><a href="http://developer.android.com/reference/java/lang/Object.html">java.lang.Object</a></td>
+    </tr>
+    
+
+    <tr>
+        
+            <td class="jd-inheritance-space">&nbsp;&nbsp;&nbsp;&#x21b3;</td>
+         	
+        <td colspan="1" class="jd-inheritance-class-cell">android.webkit.HTCWebCore</td>
+    </tr>
+    
+
+</table>
+
+
+
+
+
+
+
+<div class="jd-descr">
+
+
+
+
+
+
+</div><!-- jd-descr -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="jd-descr">
+
+
+<h2>Summary</h2>
+
+
+
+<!-- ======== NESTED CLASS SUMMARY ======== -->
+<table id="nestedclasses" class="jd-sumtable"><tr><th colspan="12">Nested Classes</th></tr>
+
+
+  
+    <tr class="alt-color api apilevel-4.20" >
+      <td class="jd-typecol"><nobr>
+        
+         
+         
+        
+        interface</nobr></td>
+      <td class="jd-linkcol"><a href="../../android/webkit/HTCWebCore.OnWebViewTabEffectListener.html">HTCWebCore.OnWebViewTabEffectListener</a></td>
+      <td class="jd-descrcol" width="100%">&nbsp;</td>
+    </tr>
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ======== CONSTRUCTOR SUMMARY ======== -->
+<table id="pubctors" class="jd-sumtable"><tr><th colspan="12">Public Constructors</th></tr>
+
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            </nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#HTCWebCore(android.webkit.WebViewCore, android.webkit.WebView)">HTCWebCore</a></span>(WebViewCore webcore, <a href="http://developer.android.com/reference/android/webkit/WebView.html">WebView</a> webview)</nobr>
+        
+  </td></tr>
+
+
+
+</table>
+
+
+
+
+
+
+<!-- ========== METHOD SUMMARY =========== -->
+<table id="pubmethods" class="jd-sumtable"><tr><th colspan="12">Public Methods</th></tr>
+
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#drawContentPicture(android.graphics.Canvas, int, boolean, boolean)">drawContentPicture</a></span>(<a href="http://developer.android.com/reference/android/graphics/Canvas.html">Canvas</a> canvas, int color, boolean animatingZoom, boolean animatingScroll)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/android/webkit/CacheManager.CacheResult.html">CacheManager.CacheResult</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#getCacheFile(java.lang.String)">getCacheFile</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> url)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#getCopiedStyleText()">getCopiedStyleText</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/android/graphics/Bitmap.html">Bitmap</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#getNodeCapture(int, int, int)">getNodeCapture</a></span>(int pointer, int w, int h)</nobr>
+        
+        <div class="jd-descrdiv">get partial capture of a node, capture will fit in given width/height.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#isSkipClipboardChang()">isSkipClipboardChang</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#isThisWebCoreBlocked()">isThisWebCoreBlocked</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#isWebCoreBlocked()">isWebCoreBlocked</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#isWebCoreBusy()">isWebCoreBusy</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeDumpHeap()">nativeDumpHeap</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeEnableGifAnimation(boolean)">nativeEnableGifAnimation</a></span>(boolean enable)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeFindNextTableNode(int, boolean)">nativeFindNextTableNode</a></span>(int pointer, boolean traverseNestedTables)</nobr>
+        
+        <div class="jd-descrdiv">traversal next text node pointer from pointer</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeFindNextTableNode(int)">nativeFindNextTableNode</a></span>(int pointer)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeFindNextTextNode(int)">nativeFindNextTextNode</a></span>(int pointer)</nobr>
+        
+        <div class="jd-descrdiv">
+      <em>
+  This method is deprecated.
+      !!!DO NOT USE THIS FUNCTION DIRECTLY!!!<br>
+ traversal next text node pointer from pointer</em></div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeFindParagraphBound(int, int, boolean, android.graphics.Rect)">nativeFindParagraphBound</a></span>(int x, int y, boolean onlyTextNode, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> r)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeFindParagraphBoundByNode(int, boolean, android.graphics.Rect)">nativeFindParagraphBoundByNode</a></span>(int node, boolean onlyTextNode, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> r)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeFindTextBound(int, int, android.webkit.SelectionUnitInfo, boolean)">nativeFindTextBound</a></span>(int x, int y, SelectionUnitInfo o, boolean isWordBased)</nobr>
+        
+        <div class="jd-descrdiv">find selection info about one word include (x, y)</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeForceStopGifAnimation(boolean)">nativeForceStopGifAnimation</a></span>(boolean stop)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetBodyNode(int, android.graphics.Rect)">nativeGetBodyNode</a></span>(int pointer, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> contentBound)</nobr>
+        
+        <div class="jd-descrdiv">find BODY from <b>pointer</b> and set bound</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetCharRect(int, int, android.graphics.Rect)">nativeGetCharRect</a></span>(int pointer, int index, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> r)</nobr>
+        
+        <div class="jd-descrdiv">get rect bound <b>index</b>-th character in node-<b>pointer</b></div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetCursorPos(int, int, android.graphics.Rect)">nativeGetCursorPos</a></span>(int pointer, int index, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> r)</nobr>
+        
+        <div class="jd-descrdiv">
+      <em>
+  This method is deprecated.
+      get left side position of <b>index</b>-th character in node-<b>pointer</b></em></div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetFontPixelSizeOfTextNode(int)">nativeGetFontPixelSizeOfTextNode</a></span>(int pointer)</nobr>
+        
+        <div class="jd-descrdiv">
+      <em>
+  This method is deprecated.
+      !!!DO NOT USE THIS FUNCTION DIRECTLY!!!<br>
+ get font size of text node in pixel</em></div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetHREF(int)">nativeGetHREF</a></span>(int nodePtr)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/util/ArrayList.html">ArrayList</a>&lt;<a href="http://developer.android.com/reference/java/lang/String.html">String[]</a>&gt;</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetImageAttr()">nativeGetImageAttr</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            long</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetMaxCPUFreq()">nativeGetMaxCPUFreq</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetNodeRect(int, boolean, int)">nativeGetNodeRect</a></span>(int pointer, boolean absolute, int defaultTextWidth)</nobr>
+        
+        <div class="jd-descrdiv">get node rect area from node pointer</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/util/ArrayList.html">ArrayList</a>&lt;<a href="http://developer.android.com/reference/java/lang/String.html">String[]</a>&gt;</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetRssFeed()">nativeGetRssFeed</a></span>()</nobr>
+        
+        <div class="jd-descrdiv">get Rss Feed channels title and href</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetScopeNode(int)">nativeGetScopeNode</a></span>(int node)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetSurfaceViewBitmap(android.view.Surface, android.graphics.Canvas, android.graphics.Rect)">nativeGetSurfaceViewBitmap</a></span>(<a href="http://developer.android.com/reference/android/view/Surface.html">Surface</a> s, <a href="http://developer.android.com/reference/android/graphics/Canvas.html">Canvas</a> c, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> r)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeGetTextBetween(int, int, int, int)">nativeGetTextBetween</a></span>(int startNodePtr, int startIndx, int endNodePtr, int endNodeIndx)</nobr>
+        
+        <div class="jd-descrdiv">copy text from start node, start index(include) to end node, end index(exclude)</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeHasRssFeed()">nativeHasRssFeed</a></span>()</nobr>
+        
+        <div class="jd-descrdiv">get if Rss Feed channels exists</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeIsDocumentParsing()">nativeIsDocumentParsing</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeIsSupportGifAnimUISetting()">nativeIsSupportGifAnimUISetting</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeIsTextNode(int, int)">nativeIsTextNode</a></span>(int x, int y)</nobr>
+        
+        <div class="jd-descrdiv">check whether node at x, y is an image or not</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeSaveImage(int, int, java.lang.String, boolean)">nativeSaveImage</a></span>(int x, int y, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> path, boolean getExtension)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeSelectParagraphText(int, int, android.graphics.Rect)">nativeSelectParagraphText</a></span>(int startNodePtr, int endNodePtr, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> scope)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeSetImageAttr(java.lang.String, java.lang.String, int)">nativeSetImageAttr</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> width, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> height, int pointer)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeSetSkiaFontCacheSize(long)">nativeSetSkiaFontCacheSize</a></span>(long lCacheSize_Byte)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeSmartTouchUp(int, int)">nativeSmartTouchUp</a></span>(int x, int y)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeTrimMemory()">nativeTrimMemory</a></span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeisImageNode(int)">nativeisImageNode</a></span>(int node)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#nativeisTextNode(int)">nativeisTextNode</a></span>(int node)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#setCopiedStyleText(java.lang.String)">setCopiedStyleText</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> text)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#setIgnorePictureAfterFirstLayout(boolean)">setIgnorePictureAfterFirstLayout</a></span>(boolean set)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.20" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="../../android/webkit/HTCWebCore.html#setSkipClipboardChang(boolean)">setSkipClipboardChang</a></span>(boolean skip)</nobr>
+        
+  </td></tr>
+
+
+
+</table>
+
+
+
+
+
+
+
+<!-- ========== METHOD SUMMARY =========== -->
+<table id="inhmethods" class="jd-sumtable"><tr><th>
+  <a href="#" class="toggle-all" onclick="return toggleAllInherited(this, null)">[Expand]</a>
+  <div style="clear:left;">Inherited Methods</div></th></tr>
+
+
+<tr class="api apilevel-" >
+<td colspan="12">
+  <a href="#" onclick="return toggleInherited(this, null)" id="inherited-methods-java.lang.Object" class="jd-expando-trigger closed"
+          ><img id="inherited-methods-java.lang.Object-trigger"
+          src="../../../assets/images/triangle-closed.png"
+          class="jd-expando-trigger-img" /></a>
+From class
+
+  <a href="http://developer.android.com/reference/java/lang/Object.html">java.lang.Object</a>
+
+<div id="inherited-methods-java.lang.Object">
+  <div id="inherited-methods-java.lang.Object-list"
+        class="jd-inheritedlinks">
+  </div>
+  <div id="inherited-methods-java.lang.Object-summary" style="display: none;">
+    <table class="jd-sumtable-expando">
+    
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/Object.html">Object</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">clone</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">equals</span>(<a href="http://developer.android.com/reference/java/lang/Object.html">Object</a> arg0)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">finalize</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/Class.html">Class</a>&lt;?&gt;</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">getClass</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">hashCode</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">notify</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">notifyAll</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">toString</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>(long arg0, int arg1)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>(long arg0)</nobr>
+        
+  </td></tr>
+
+
+</table>
+  </div>
+</div>
+</td></tr>
+
+
+</table>
+
+
+</div><!-- jd-descr (summary) -->
+
+<!-- Details -->
+
+
+
+
+
+
+
+
+<!-- XML Attributes -->
+
+
+<!-- Enum Values -->
+
+
+<!-- Constants -->
+
+
+<!-- Fields -->
+
+
+<!-- Public ctors -->
+
+
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+<h2>Public Constructors</h2>
+
+
+
+<A NAME="HTCWebCore(android.webkit.WebViewCore, android.webkit.WebView)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        
+      </span>
+      <span class="sympad">HTCWebCore</span>
+      <span class="normal">(WebViewCore webcore, <a href="http://developer.android.com/reference/android/webkit/WebView.html">WebView</a> webview)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+<!-- Protected ctors -->
+
+
+
+<!-- ========= METHOD DETAIL ======== -->
+<!-- Public methdos -->
+
+<h2>Public Methods</h2>
+
+
+
+<A NAME="drawContentPicture(android.graphics.Canvas, int, boolean, boolean)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">drawContentPicture</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/graphics/Canvas.html">Canvas</a> canvas, int color, boolean animatingZoom, boolean animatingScroll)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="getCacheFile(java.lang.String)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/android/webkit/CacheManager.CacheResult.html">CacheManager.CacheResult</a>
+      </span>
+      <span class="sympad">getCacheFile</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> url)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="getCopiedStyleText()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">getCopiedStyleText</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="getNodeCapture(int, int, int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/android/graphics/Bitmap.html">Bitmap</a>
+      </span>
+      <span class="sympad">getNodeCapture</span>
+      <span class="normal">(int pointer, int w, int h)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>get partial capture of a node, capture will fit in given width/height.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>pointer</td>
+          <td>node pointer</td>
+        </tr>
+        <tr>
+          <th>w</td>
+          <td>desired bitmap width</td>
+        </tr>
+        <tr>
+          <th>h</td>
+          <td>desired bitmap height</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>captured bitmap(w * h), null if something wrong
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="isSkipClipboardChang()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">isSkipClipboardChang</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="isThisWebCoreBlocked()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">isThisWebCoreBlocked</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="isWebCoreBlocked()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">isWebCoreBlocked</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="isWebCoreBusy()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">isWebCoreBusy</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeDumpHeap()"></A>
+
+<div class="jd-details api apilevel-"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">nativeDumpHeap</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level">API Level </a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeEnableGifAnimation(boolean)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">nativeEnableGifAnimation</span>
+      <span class="normal">(boolean enable)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeFindNextTableNode(int, boolean)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">nativeFindNextTableNode</span>
+      <span class="normal">(int pointer, boolean traverseNestedTables)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>traversal next text node pointer from pointer</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>pointer</td>
+          <td>for start traversal, set 0 will traversal from root document</td>
+        </tr>
+        <tr>
+          <th>traverseNestedTables</td>
+          <td>find nested tables</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>next text node, may be NULL
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeFindNextTableNode(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">nativeFindNextTableNode</span>
+      <span class="normal">(int pointer)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeFindNextTextNode(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">nativeFindNextTextNode</span>
+      <span class="normal">(int pointer)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      <p>
+  <p class="caution">
+      <strong>
+  This method is deprecated.</strong><br/> !!!DO NOT USE THIS FUNCTION DIRECTLY!!!<br>
+ traversal next text node pointer from pointer
+  </p>
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>pointer</td>
+          <td>for start traversal, set 0 will traversal from root document</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>next text node, may be NULL
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeFindParagraphBound(int, int, boolean, android.graphics.Rect)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">nativeFindParagraphBound</span>
+      <span class="normal">(int x, int y, boolean onlyTextNode, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> r)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeFindParagraphBoundByNode(int, boolean, android.graphics.Rect)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">nativeFindParagraphBoundByNode</span>
+      <span class="normal">(int node, boolean onlyTextNode, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> r)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>node</td>
+          <td>text node pointer</td>
+        </tr>
+        <tr>
+          <th>r</td>
+          <td>set as empty first
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeFindTextBound(int, int, android.webkit.SelectionUnitInfo, boolean)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">nativeFindTextBound</span>
+      <span class="normal">(int x, int y, SelectionUnitInfo o, boolean isWordBased)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>find selection info about one word include (x, y)</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>x</td>
+          <td>x pos</td>
+        </tr>
+        <tr>
+          <th>y</td>
+          <td>y pos</td>
+        </tr>
+        <tr>
+          <th>o</td>
+          <td>store setectino info</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>node pointer
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeForceStopGifAnimation(boolean)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">nativeForceStopGifAnimation</span>
+      <span class="normal">(boolean stop)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetBodyNode(int, android.graphics.Rect)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">nativeGetBodyNode</span>
+      <span class="normal">(int pointer, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> contentBound)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>find BODY from <b>pointer</b> and set bound</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>pointer</td>
+          <td>start node pointer</td>
+        </tr>
+        <tr>
+          <th>contentBound</td>
+          <td>will put content bound</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>body node pointer
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetCharRect(int, int, android.graphics.Rect)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">nativeGetCharRect</span>
+      <span class="normal">(int pointer, int index, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> r)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>get rect bound <b>index</b>-th character in node-<b>pointer</b></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>pointer</td>
+          <td>node</td>
+        </tr>
+        <tr>
+          <th>r</td>
+          <td>bound</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>true if character is found
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetCursorPos(int, int, android.graphics.Rect)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">nativeGetCursorPos</span>
+      <span class="normal">(int pointer, int index, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> r)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      <p>
+  <p class="caution">
+      <strong>
+  This method is deprecated.</strong><br/> get left side position of <b>index</b>-th character in node-<b>pointer</b>
+  </p>
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>pointer</td>
+          <td>node</td>
+        </tr>
+        <tr>
+          <th>r</td>
+          <td>store cursor, width is zero</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>true if character is found
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetFontPixelSizeOfTextNode(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">nativeGetFontPixelSizeOfTextNode</span>
+      <span class="normal">(int pointer)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      <p>
+  <p class="caution">
+      <strong>
+  This method is deprecated.</strong><br/> !!!DO NOT USE THIS FUNCTION DIRECTLY!!!<br>
+ get font size of text node in pixel
+  </p>
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>pointer</td>
+          <td>text node</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>font size, -1 means some thing wrong
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetHREF(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">nativeGetHREF</span>
+      <span class="normal">(int nodePtr)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetImageAttr()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/util/ArrayList.html">ArrayList</a>&lt;<a href="http://developer.android.com/reference/java/lang/String.html">String[]</a>&gt;
+      </span>
+      <span class="sympad">nativeGetImageAttr</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetMaxCPUFreq()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        long
+      </span>
+      <span class="sympad">nativeGetMaxCPUFreq</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetNodeRect(int, boolean, int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a>
+      </span>
+      <span class="sympad">nativeGetNodeRect</span>
+      <span class="normal">(int pointer, boolean absolute, int defaultTextWidth)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>get node rect area from node pointer</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>pointer</td>
+          <td>The pointer of node.</td>
+        </tr>
+        <tr>
+          <th>absolute</td>
+          <td>Is calculate absolute or use special width in text and text input</td>
+        </tr>
+        <tr>
+          <th>defaultTextWidth</td>
+          <td>is default text wrap width when hit a text node, ignore if absolute is true
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetRssFeed()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/util/ArrayList.html">ArrayList</a>&lt;<a href="http://developer.android.com/reference/java/lang/String.html">String[]</a>&gt;
+      </span>
+      <span class="sympad">nativeGetRssFeed</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>get Rss Feed channels title and href</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>String[2] array of channels for title and href
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetScopeNode(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">nativeGetScopeNode</span>
+      <span class="normal">(int node)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetSurfaceViewBitmap(android.view.Surface, android.graphics.Canvas, android.graphics.Rect)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">nativeGetSurfaceViewBitmap</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/view/Surface.html">Surface</a> s, <a href="http://developer.android.com/reference/android/graphics/Canvas.html">Canvas</a> c, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> r)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeGetTextBetween(int, int, int, int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">nativeGetTextBetween</span>
+      <span class="normal">(int startNodePtr, int startIndx, int endNodePtr, int endNodeIndx)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>copy text from start node, start index(include) to end node, end index(exclude)</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>may be null
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeHasRssFeed()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">nativeHasRssFeed</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>get if Rss Feed channels exists</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>true if exist at least one channel
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeIsDocumentParsing()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">nativeIsDocumentParsing</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeIsSupportGifAnimUISetting()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">nativeIsSupportGifAnimUISetting</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeIsTextNode(int, int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">nativeIsTextNode</span>
+      <span class="normal">(int x, int y)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>check whether node at x, y is an image or not</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>x</td>
+          <td>content coordination.</td>
+        </tr>
+        <tr>
+          <th>y</td>
+          <td>content coordination.
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeSaveImage(int, int, java.lang.String, boolean)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">nativeSaveImage</span>
+      <span class="normal">(int x, int y, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> path, boolean getExtension)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeSelectParagraphText(int, int, android.graphics.Rect)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="http://developer.android.com/reference/java/lang/String.html">String</a>
+      </span>
+      <span class="sympad">nativeSelectParagraphText</span>
+      <span class="normal">(int startNodePtr, int endNodePtr, <a href="http://developer.android.com/reference/android/graphics/Rect.html">Rect</a> scope)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeSetImageAttr(java.lang.String, java.lang.String, int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">nativeSetImageAttr</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> width, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> height, int pointer)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeSetSkiaFontCacheSize(long)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">nativeSetSkiaFontCacheSize</span>
+      <span class="normal">(long lCacheSize_Byte)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeSmartTouchUp(int, int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        int
+      </span>
+      <span class="sympad">nativeSmartTouchUp</span>
+      <span class="normal">(int x, int y)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeTrimMemory()"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">nativeTrimMemory</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeisImageNode(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">nativeisImageNode</span>
+      <span class="normal">(int node)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="nativeisTextNode(int)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        boolean
+      </span>
+      <span class="sympad">nativeisTextNode</span>
+      <span class="normal">(int node)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="setCopiedStyleText(java.lang.String)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setCopiedStyleText</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> text)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="setIgnorePictureAfterFirstLayout(boolean)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setIgnorePictureAfterFirstLayout</span>
+      <span class="normal">(boolean set)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="setSkipClipboardChang(boolean)"></A>
+
+<div class="jd-details api apilevel-4.20"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        void
+      </span>
+      <span class="sympad">setSkipClipboardChang</span>
+      <span class="normal">(boolean skip)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="../../guide/appendix/api-levels.html#level4.20">API Level 4.20</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- ========= METHOD DETAIL ======== -->
+
+
+
+<!-- ========= END OF CLASS DATA ========= -->
+<A NAME="navbar_top"></A>
+
+<div id="footer">
+Generated by <a href="http://code.google.com/p/doclava/">Doclava</a>.
+</div> <!-- end footer -->
+
+</div> <!-- jd-content -->
+
+</div><!-- end doc-content -->
+
+</div> <!-- end body-content --> 
+
+<script type="text/javascript">
+init(); /* initialize doclava-developer-docs.js */
+</script>
+
+</body>
+</html>
